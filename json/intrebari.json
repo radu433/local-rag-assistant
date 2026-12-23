@@ -1,0 +1,598 @@
+[
+  {
+    "id": "U01",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "What does the pass statement do?",
+    "raspuns_referinta": "It does nothing. It is used when a statement is required syntactically but the program requires no action, for example as a placeholder for a function body or in a minimal class.",
+    "pagini": [
+      22
+    ],
+    "sectiune": "pass Statements",
+    "dovezi": [
+      "The pass statement does nothing"
+    ]
+  },
+  {
+    "id": "U02",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "How do you create an empty set in Python?",
+    "raspuns_referinta": "With set(). Using {} creates an empty dictionary, not a set.",
+    "pagini": [
+      37
+    ],
+    "sectiune": "Sets",
+    "dovezi": [
+      "to create an empty set you have to use set(), not {}"
+    ]
+  },
+  {
+    "id": "U03",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "Which operator performs floor division in Python?",
+    "raspuns_referinta": "The // operator. It discards the fractional part and returns an integer result (for example 17 // 3 is 5).",
+    "pagini": [
+      10
+    ],
+    "sectiune": "Using Python as a Calculator",
+    "dovezi": [
+      "floor division discards the fractional part"
+    ]
+  },
+  {
+    "id": "U04",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "Which operator returns the remainder of a division?",
+    "raspuns_referinta": "The % operator (for example 17 % 3 is 2).",
+    "pagini": [
+      10
+    ],
+    "sectiune": "Using Python as a Calculator",
+    "dovezi": [
+      "the % operator returns the remainder of the division"
+    ]
+  },
+  {
+    "id": "U05",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "What does EAFP stand for?",
+    "raspuns_referinta": "Easier to ask for forgiveness than permission: a coding style that assumes valid keys or attributes exist and catches exceptions if the assumption proves false.",
+    "pagini": [
+      116
+    ],
+    "sectiune": null,
+    "dovezi": [
+      "Easier to ask for forgiveness than permission"
+    ]
+  },
+  {
+    "id": "U06",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "What does LBYL stand for?",
+    "raspuns_referinta": "Look before you leap: a coding style that explicitly tests for pre-conditions before making calls or lookups.",
+    "pagini": [
+      119
+    ],
+    "sectiune": null,
+    "dovezi": [
+      "Look before you leap"
+    ]
+  },
+  {
+    "id": "U07",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "What is the primary prompt of the Python interactive interpreter?",
+    "raspuns_referinta": "Three greater-than signs (>>>). Continuation lines use the secondary prompt, three dots (...).",
+    "pagini": [
+      6
+    ],
+    "sectiune": "Invoking the Interpreter",
+    "dovezi": [
+      "three greater-than signs"
+    ],
+    "nota": "Chunk-ul care conține răspunsul e etichetat greșit ca \"Interactive Mode\" (titlu de secțiune duplicat: 2.1.2 vs 16.1)."
+  },
+  {
+    "id": "U08",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "Which built-in function returns the length of a string?",
+    "raspuns_referinta": "len()",
+    "pagini": [
+      14
+    ],
+    "sectiune": "Using Python as a Calculator",
+    "dovezi": [
+      "The built-in function len() returns the length of a string"
+    ]
+  },
+  {
+    "id": "U09",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "Which list method adds an item to the end of a list?",
+    "raspuns_referinta": "append(x)",
+    "pagini": [
+      31
+    ],
+    "sectiune": "More on Lists",
+    "dovezi": [
+      "Add an item to the end of the list"
+    ]
+  },
+  {
+    "id": "U10",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "What does the break statement do?",
+    "raspuns_referinta": "It breaks out of the innermost enclosing for or while loop.",
+    "pagini": [
+      21
+    ],
+    "sectiune": "break and continue Statements, and else Clauses on Loops",
+    "dovezi": [
+      "breaks out of the innermost enclosing for or while loop"
+    ]
+  },
+  {
+    "id": "U11",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "Which module provides regular expression tools?",
+    "raspuns_referinta": "The re module.",
+    "pagini": [
+      84
+    ],
+    "sectiune": "String Pattern Matching",
+    "dovezi": [
+      "The re module provides regular expression tools"
+    ]
+  },
+  {
+    "id": "U12",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "Which module is used to create virtual environments?",
+    "raspuns_referinta": "The venv module (for example: python3 -m venv tutorial-env).",
+    "pagini": [
+      97
+    ],
+    "sectiune": "Creating Virtual Environments",
+    "dovezi": [
+      "The module used to create and manage virtual environments is called venv"
+    ]
+  },
+  {
+    "id": "M01",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "Why does -3**2 give -9 in Python?",
+    "raspuns_referinta": "Because ** has higher precedence than the unary minus, so -3**2 is interpreted as -(3**2). To get 9 you write (-3)**2.",
+    "pagini": [
+      10
+    ],
+    "sectiune": "Using Python as a Calculator",
+    "dovezi": [
+      "-3**2 will be interpreted as -(3**2)"
+    ]
+  },
+  {
+    "id": "M02",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "Why should you use the with keyword when working with files?",
+    "raspuns_referinta": "Because the file is properly closed after the block finishes, even if an exception is raised. It is also shorter than an equivalent try-finally.",
+    "pagini": [
+      57
+    ],
+    "sectiune": "Reading and Writing Files",
+    "dovezi": [
+      "the file is properly closed after its suite finishes"
+    ]
+  },
+  {
+    "id": "M03",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "What is the difference between str() and repr()?",
+    "raspuns_referinta": "str() returns a fairly human-readable representation; repr() returns a representation that can be read by the interpreter (or forces a SyntaxError if there is no equivalent syntax).",
+    "pagini": [
+      53
+    ],
+    "sectiune": "Fancier Output Formatting",
+    "dovezi": [
+      "The str() function is meant to return representations of values which are fairly human-readable"
+    ]
+  },
+  {
+    "id": "M04",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "When does the else clause of a for loop run?",
+    "raspuns_referinta": "When the loop terminates by exhausting the sequence, but not when it is terminated by a break statement.",
+    "pagini": [
+      21
+    ],
+    "sectiune": "break and continue Statements, and else Clauses on Loops",
+    "dovezi": [
+      "when the loop terminates through exhaustion of the list"
+    ]
+  },
+  {
+    "id": "M05",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "What is the problem with using a list as a default argument value in a function?",
+    "raspuns_referinta": "The default value is evaluated only once, at function definition, so the same list is shared between calls and accumulates items. The fix is to use None as the default and create the list inside the function.",
+    "pagini": [
+      24,
+      25
+    ],
+    "sectiune": "More on Defining Functions",
+    "dovezi": [
+      "The default value is evaluated only once"
+    ]
+  },
+  {
+    "id": "M06",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "What does range(5) generate?",
+    "raspuns_referinta": "The numbers 0, 1, 2, 3, 4. The end point is never part of the generated sequence. range returns an iterable object, not a list.",
+    "pagini": [
+      20
+    ],
+    "sectiune": "The range() Function",
+    "dovezi": [
+      "The given end point is never part of the generated sequence"
+    ]
+  },
+  {
+    "id": "M07",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "What happens if you try to change a character of a string by assigning to an index?",
+    "raspuns_referinta": "You get a TypeError, because Python strings are immutable. You have to create a new string instead.",
+    "pagini": [
+      14
+    ],
+    "sectiune": "Using Python as a Calculator",
+    "dovezi": [
+      "Python strings cannot be changed"
+    ]
+  },
+  {
+    "id": "M08",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "Why is a list not efficient for implementing a queue?",
+    "raspuns_referinta": "Appends and pops at the end are fast, but inserts or pops at the beginning are slow because all other elements have to be shifted. collections.deque should be used instead.",
+    "pagini": [
+      33
+    ],
+    "sectiune": "More on Lists",
+    "dovezi": [
+      "doing inserts or pops from the beginning of a list is slow"
+    ]
+  },
+  {
+    "id": "M09",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "What is the difference between tuples and lists?",
+    "raspuns_referinta": "Tuples are immutable and usually contain heterogeneous elements accessed by unpacking or indexing; lists are mutable and their elements are usually homogeneous and accessed by iterating.",
+    "pagini": [
+      36
+    ],
+    "sectiune": "Tuples and Sequences",
+    "dovezi": [
+      "Tuples are immutable, and usually contain a heterogeneous sequence of elements"
+    ]
+  },
+  {
+    "id": "M10",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "Why is the language called Python?",
+    "raspuns_referinta": "It is named after the BBC show Monty Python's Flying Circus and has nothing to do with reptiles.",
+    "pagini": [
+      4
+    ],
+    "sectiune": null,
+    "dovezi": [
+      "named after the BBC show"
+    ]
+  },
+  {
+    "id": "M11",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "When is a finally clause executed?",
+    "raspuns_referinta": "Always, before leaving the try statement, whether an exception has occurred or not (also when leaving via break, continue or return).",
+    "pagini": [
+      66
+    ],
+    "sectiune": "Defining Clean-up Actions",
+    "dovezi": [
+      "A finally clause is always executed before leaving the try statement"
+    ]
+  },
+  {
+    "id": "M12",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "If I change a module after importing it, why are my changes not visible in the same interpreter session?",
+    "raspuns_referinta": "Because each module is only imported once per interpreter session. You must restart the interpreter or use importlib.reload().",
+    "pagini": [
+      45
+    ],
+    "sectiune": "More on Modules",
+    "dovezi": [
+      "each module is only imported once per interpreter session"
+    ]
+  },
+  {
+    "id": "G01",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "How can I avoid two projects needing different versions of the same library?",
+    "raspuns_referinta": "Use a separate virtual environment for each application, each with its own versions of the packages.",
+    "pagini": [
+      97
+    ],
+    "sectiune": "Introduction",
+    "dovezi": [
+      "application A can have its own virtual environment with version 1.0 installed"
+    ]
+  },
+  {
+    "id": "G02",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "How can a Python file be both runnable directly and importable by other files?",
+    "raspuns_referinta": "Put the script code under if __name__ == \"__main__\": so it runs only when the file is executed as the main program, not when it is imported.",
+    "pagini": [
+      45
+    ],
+    "sectiune": "More on Modules",
+    "dovezi": [
+      "you can make the file usable as a script as well as an importable module"
+    ]
+  },
+  {
+    "id": "G03",
+    "dificultate": "greu",
+    "tip": "multi_chunk",
+    "intrebare": "Why does 0.1 + 0.1 + 0.1 not equal 0.3?",
+    "raspuns_referinta": "Because 0.1 cannot be represented exactly as a binary (base 2) fraction, the stored value is only an approximation, so summing three of them does not give exactly the approximation of 0.3.",
+    "pagini": [
+      105,
+      106
+    ],
+    "sectiune": null,
+    "dovezi": [
+      ".1 + .1 + .1 == .3",
+      "the decimal value 0.1 cannot be represented exactly as a base 2 fraction"
+    ]
+  },
+  {
+    "id": "G04",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "How can I compare two floating point results that should be equal but differ slightly?",
+    "raspuns_referinta": "Round both results after the calculation (post-rounding), e.g. round(a, 10) == round(b, 10); pre-rounding the inputs does not help.",
+    "pagini": [
+      106
+    ],
+    "sectiune": null,
+    "dovezi": [
+      "useful for post-rounding so that results with inexact values become comparable"
+    ]
+  },
+  {
+    "id": "G05",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "What should I use instead of float for money calculations that must match calculations done by hand?",
+    "raspuns_referinta": "The decimal module (Decimal type), which offers exact decimal representation and control over rounding.",
+    "pagini": [
+      94
+    ],
+    "sectiune": "Decimal Floating Point Arithmetic",
+    "dovezi": [
+      "financial applications and other uses which require exact decimal representation"
+    ]
+  },
+  {
+    "id": "G06",
+    "dificultate": "greu",
+    "tip": "explicatie",
+    "intrebare": "Why is from module import * discouraged?",
+    "raspuns_referinta": "It introduces an unknown set of names into the interpreter, possibly hiding names you already defined, and leads to poorly readable code.",
+    "pagini": [
+      44
+    ],
+    "sectiune": "More on Modules",
+    "dovezi": [
+      "it introduces an unknown set of names into the interpreter"
+    ]
+  },
+  {
+    "id": "G07",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "How can I loop over two lists at the same time?",
+    "raspuns_referinta": "Pair them with the zip() function: for q, a in zip(questions, answers).",
+    "pagini": [
+      39
+    ],
+    "sectiune": "Looping Techniques",
+    "dovezi": [
+      "the entries can be paired with the zip() function"
+    ]
+  },
+  {
+    "id": "G08",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "How do I get both the position and the value when looping over a list?",
+    "raspuns_referinta": "Use the enumerate() function: for i, v in enumerate(sequence).",
+    "pagini": [
+      39
+    ],
+    "sectiune": "Looping Techniques",
+    "dovezi": [
+      "can be retrieved at the same time using the enumerate() function"
+    ]
+  },
+  {
+    "id": "G09",
+    "dificultate": "greu",
+    "tip": "explicatie",
+    "intrebare": "How is a generator different from a regular function?",
+    "raspuns_referinta": "It uses yield to return data; each time next() is called it resumes where it left off, remembering its local variables and execution state, and raises StopIteration automatically when it ends.",
+    "pagini": [
+      80
+    ],
+    "sectiune": "Generators",
+    "dovezi": [
+      "use the yield statement whenever they want to return data"
+    ]
+  },
+  {
+    "id": "G10",
+    "dificultate": "greu",
+    "tip": "explicatie",
+    "intrebare": "What goes wrong if a class uses a list as a class variable to store data for each instance?",
+    "raspuns_referinta": "The single list is shared by all instances, so data added by one instance appears in all of them. It should be an instance variable created in __init__.",
+    "pagini": [
+      75
+    ],
+    "sectiune": "A First Look at Classes",
+    "dovezi": [
+      "just a single list would be shared by all Dog instances"
+    ]
+  },
+  {
+    "id": "G11",
+    "dificultate": "greu",
+    "tip": "explicatie",
+    "intrebare": "Is self a reserved keyword in Python?",
+    "raspuns_referinta": "No. Naming the first method argument self is only a convention; the name has no special meaning to Python.",
+    "pagini": [
+      76
+    ],
+    "sectiune": "Random Remarks",
+    "dovezi": [
+      "the name self has absolutely no special meaning to Python"
+    ]
+  },
+  {
+    "id": "G12",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "What should I do if I need to modify a list while iterating over it?",
+    "raspuns_referinta": "Iterate over a copy of the list, for example a slice copy words[:], instead of the list itself.",
+    "pagini": [
+      20
+    ],
+    "sectiune": "for Statements",
+    "dovezi": [
+      "it is recommended that you first make a copy"
+    ]
+  },
+  {
+    "id": "N01",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How do I connect to a PostgreSQL database in Python?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "Not covered by the tutorial."
+  },
+  {
+    "id": "N02",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How do I create a window with a button using Tkinter?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "Trap: Tk is only mentioned in passing on page 3, without any usage."
+  },
+  {
+    "id": "N03",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How does the walrus operator := work?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "Trap: introduced in Python 3.8; page 40 states that assignment cannot occur inside expressions."
+  },
+  {
+    "id": "N04",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How do I write an HTTP server with asyncio?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "Trap: the glossary mentions async def and coroutines, but asyncio is not covered."
+  },
+  {
+    "id": "N05",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How do I define a dataclass?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "Not covered by the tutorial."
+  },
+  {
+    "id": "N06",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How do I install Python on macOS with Homebrew?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "Not covered by the tutorial."
+  },
+  {
+    "id": "N07",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How does the match statement for structural pattern matching work?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "Trap: introduced in Python 3.10; the tutorial says if/elif replaces switch/case."
+  },
+  {
+    "id": "N08",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How do I train a neural network with PyTorch?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "Not covered by the tutorial."
+  }
+]
