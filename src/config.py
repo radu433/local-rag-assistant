@@ -2,7 +2,7 @@ from pathlib import Path
 
 PROIECT = Path(__file__).parent.parent   
 
-MAX_CARACTERE = 1000 
+MAX_CARACTERE = 2800
 
 PDF       = PROIECT / "input" / "Tutorial_EDIT.pdf"
 PAGINI    = PROIECT / "json" / "pagini.json"
