@@ -2,7 +2,7 @@ from cautare import cauta
 import re
 import json
 import numpy as np
-from config import INTREBARI,CHUNKURI,VECTORI,OUTPUT
+from config import INTREBARI,CHUNKURI,VECTORI,EVALUARE
 
 
 def normalizare(text):
@@ -106,7 +106,7 @@ if __name__ == "__main__":
 
     metrici = rezumat(rezultate)
 
-    with open(OUTPUT / "evaluare_retrieval_chunkuri_max_2000.json", "w", encoding="utf-8") as f:
+    with open(EVALUARE / "evaluare_retrieval_chunkuri_max_2000.json", "w", encoding="utf-8") as f:
         json.dump({"rezultate": rezultate, "metrici": metrici}, f, ensure_ascii=False, indent=2)
-    print("\nSalvat în", OUTPUT / "evaluare_retrieval.json")
+    print("\nSalvat în", EVALUARE / "evaluare_retrieval.json")
             

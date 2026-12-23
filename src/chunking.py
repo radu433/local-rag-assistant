@@ -15,7 +15,7 @@ def inchide_chunk(randuri_etichetate,id):
     return {"id": id, "text": text, "pagina_start": pagina_start,
             "pagina_end": pagina_end, "capitol": capitol, "sectiune": sectiune}
 
-def fa_chunk(randuri_etichetate,max_caratere=2000,overlaps=2,min_caractere=200):
+def fa_chunk(randuri_etichetate,max_caratere=1000,overlaps=2,min_caractere=200):
    chunkuri=[] #r["sectiune"]!=curente[-1]["sectiune"]
    curente=[]
    lungime=0
