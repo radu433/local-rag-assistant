@@ -1,12 +1,77 @@
-from cautare import cauta
+from cautare import cauta,cauta_in_vecini
 import re
 import json
 import numpy as np
 from config import INTREBARI,CHUNKURI,VECTORI,EVALUARE
 
+COLOANE = ["acop_top3", "acop_vecini", "acop_top9", "car_top3", "car_vecini", "car_top9"]
+
+
+def tabel_acoperire(rezultate):
+    normale = [r for r in rezultate if r["dificultate"] != "fara_raspuns"]
+    capcane = [r for r in rezultate if r["dificultate"] == "fara_raspuns"]
+
+    grupuri = {d: [r for r in normale if r["dificultate"] == d]
+               for d in ["usor", "mediu", "greu"]}
+    grupuri["TOTAL"] = normale
+
+    
+    print()
+    print(f"{'':<8}" + "".join(f"{c.replace('_', ' '):>13}" for c in COLOANE))
+
+    medii_toate = {}
+    for nume, grup in grupuri.items():
+        medii = {col: medie([r[col] for r in grup]) for col in COLOANE}
+        medii_toate[nume] = medii
+
+        celule = []
+        for col in COLOANE:
+            v = medii[col]
+            if v is None:
+                celule.append(f"{'-':>13}")
+            elif col.startswith("acop"):
+                celule.append(f"{v:>13.0%}")
+            else:
+                celule.append(f"{v:>13.0f}")
+        print(f"{nume:<8}" + "".join(celule))
+
+    
+    medii_capcane = {col: medie([r[col] for r in capcane])
+                     for col in COLOANE if col.startswith("car")}
+    medii_toate["capcane"] = medii_capcane
+    print(f"\nCaractere medii în context la capcane: "
+          f"top3 {medii_capcane['car_top3']:.0f}, "
+          f"vecini {medii_capcane['car_vecini']:.0f}, "
+          f"top9 {medii_capcane['car_top9']:.0f}")
+
+    return medii_toate
+
+def medie(valori):
+    m=0
+    k=0
+    for i in valori:
+        if i is not None:
+            m+=i
+        else:
+            k+=1
+    if len(valori)-k==0:
+        return None
+    else:
+        return m/(len(valori)-k)
+
 
 def normalizare(text):
     return re.sub(r"\s+"," ",text)
+
+def acoperire(chunkuri_context,dovezi):
+    if not dovezi:
+        return None
+    k=0
+    text=" ".join(normalizare(c["text"])for c in chunkuri_context)
+    for d in dovezi:
+        if normalizare(d) in text:
+            k+=1
+    return k/len(dovezi)
 
 def propozitie_relevanta(rezultat,dovezi):
     for r,rez in enumerate(rezultat):
@@ -39,20 +104,39 @@ def calculeaza_metrici(rezultate):
         "MRR": suma / n
         }
    
-def evalueaza(intrebari,vectori,chunkuri,k=5):
+def evalueaza(intrebari,vectori,chunkuri,k=9):
     lista=[]
     for i in intrebari:
         rezultat=cauta(i["intrebare"],vectori,chunkuri,k)
-        if i["dovezi"]:
-            rezultat_poitie=propozitie_relevanta(rezultat,i["dovezi"])
-            
-        else:
-          rezultat_poitie=None
-
-        lista.append({"id":i["id"],"dificultate":i["dificultate"],"pozitie":rezultat_poitie,"scor_top1":float(rezultat[0][0])})
-        print(f"lista:{lista}, | intrebarea: {i["intrebare"]}")
         
-    
+        if i["dovezi"]:
+            pozitie = propozitie_relevanta(rezultat[:5], i["dovezi"])
+        else:
+            pozitie = None
+        
+        contexte = {
+            "top3":   [c for _, c in rezultat[:3]],
+            "vecini": cauta_in_vecini(rezultat[:3], chunkuri),
+            "top9":   [c for _, c in rezultat],
+        }
+
+        evaluare = {
+            "id": i["id"],
+            "dificultate": i["dificultate"],
+            "pozitie": pozitie,
+            "scor_top1": float(rezultat[0][0]),
+        }  
+
+        for nume, context in contexte.items():
+            evaluare[f"acop_{nume}"] = acoperire(context, i["dovezi"])
+            evaluare[f"car_{nume}"] = sum(len(c["text"]) for c in context)
+
+        lista.append(evaluare)
+        print(f"{i['id']}: poz={pozitie}, "
+              f"acop top3={evaluare['acop_top3']}, "
+              f"vecini={evaluare['acop_vecini']}, "
+              f"top9={evaluare['acop_top9']}")
+
     return lista    
 
 def rezumat(rezultate):  
@@ -85,6 +169,8 @@ def rezumat(rezultate):
     print(f"Scor mediu top 1, întrebări normale: {medie_normale:.3f}")
     print(f"Scor mediu top 1, capcane:           {medie_capcane:.3f}")
 
+    toate_metricile["acoperire"] = tabel_acoperire(rezultate)
+
     return toate_metricile
 
 
@@ -106,7 +192,8 @@ if __name__ == "__main__":
 
     metrici = rezumat(rezultate)
 
-    with open(EVALUARE / "evaluare_retrieval_chunkuri_max_2000.json", "w", encoding="utf-8") as f:
+    with open(EVALUARE , "w", encoding="utf-8") as f:
         json.dump({"rezultate": rezultate, "metrici": metrici}, f, ensure_ascii=False, indent=2)
     print("\nSalvat în", EVALUARE / "evaluare_retrieval.json")
+    print("\nSalvat în", EVALUARE)
             
