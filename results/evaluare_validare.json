@@ -1,0 +1,258 @@
+{
+  "rezultate": [
+    {
+      "id": "VU1",
+      "dificultate": "usor",
+      "pozitie": null,
+      "scor_top1": 0.7249949406161613,
+      "acop_top3": 0.0,
+      "car_top3": 2858,
+      "acop_vecini": 0.0,
+      "car_vecini": 8705,
+      "acop_top9": 1.0,
+      "car_top9": 8666
+    },
+    {
+      "id": "VU2",
+      "dificultate": "usor",
+      "pozitie": 1,
+      "scor_top1": 0.7036503184892684,
+      "acop_top3": 1.0,
+      "car_top3": 2737,
+      "acop_vecini": 1.0,
+      "car_vecini": 5709,
+      "acop_top9": 1.0,
+      "car_top9": 6866
+    },
+    {
+      "id": "VU3",
+      "dificultate": "usor",
+      "pozitie": 1,
+      "scor_top1": 0.7826345018742495,
+      "acop_top3": 1.0,
+      "car_top3": 2946,
+      "acop_vecini": 1.0,
+      "car_vecini": 6687,
+      "acop_top9": 1.0,
+      "car_top9": 8774
+    },
+    {
+      "id": "VU4",
+      "dificultate": "usor",
+      "pozitie": 1,
+      "scor_top1": 0.8028221489342633,
+      "acop_top3": 1.0,
+      "car_top3": 2641,
+      "acop_vecini": 1.0,
+      "car_vecini": 8050,
+      "acop_top9": 1.0,
+      "car_top9": 8341
+    },
+    {
+      "id": "VM1",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.7878761998275084,
+      "acop_top3": 1.0,
+      "car_top3": 2868,
+      "acop_vecini": 1.0,
+      "car_vecini": 6141,
+      "acop_top9": 1.0,
+      "car_top9": 8275
+    },
+    {
+      "id": "VM2",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.743292532941437,
+      "acop_top3": 1.0,
+      "car_top3": 2766,
+      "acop_vecini": 1.0,
+      "car_vecini": 7742,
+      "acop_top9": 1.0,
+      "car_top9": 8163
+    },
+    {
+      "id": "VM3",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.7640252403582148,
+      "acop_top3": 1.0,
+      "car_top3": 2269,
+      "acop_vecini": 1.0,
+      "car_vecini": 7516,
+      "acop_top9": 1.0,
+      "car_top9": 8009
+    },
+    {
+      "id": "VM4",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.7738149650175605,
+      "acop_top3": 1.0,
+      "car_top3": 2883,
+      "acop_vecini": 1.0,
+      "car_vecini": 5995,
+      "acop_top9": 1.0,
+      "car_top9": 7812
+    },
+    {
+      "id": "VG1",
+      "dificultate": "greu",
+      "pozitie": null,
+      "scor_top1": 0.7084543595372388,
+      "acop_top3": 0.0,
+      "car_top3": 2886,
+      "acop_vecini": 0.0,
+      "car_vecini": 7068,
+      "acop_top9": 1.0,
+      "car_top9": 8667
+    },
+    {
+      "id": "VG2",
+      "dificultate": "greu",
+      "pozitie": 1,
+      "scor_top1": 0.7503194870023966,
+      "acop_top3": 1.0,
+      "car_top3": 2667,
+      "acop_vecini": 1.0,
+      "car_vecini": 6583,
+      "acop_top9": 1.0,
+      "car_top9": 7419
+    },
+    {
+      "id": "VG3",
+      "dificultate": "greu",
+      "pozitie": 5,
+      "scor_top1": 0.6073651858979474,
+      "acop_top3": 0.0,
+      "car_top3": 2823,
+      "acop_vecini": 0.0,
+      "car_vecini": 7493,
+      "acop_top9": 1.0,
+      "car_top9": 8479
+    },
+    {
+      "id": "VG4",
+      "dificultate": "greu",
+      "pozitie": 1,
+      "scor_top1": 0.6582104602247826,
+      "acop_top3": 1.0,
+      "car_top3": 2866,
+      "acop_vecini": 1.0,
+      "car_vecini": 6131,
+      "acop_top9": 1.0,
+      "car_top9": 7841
+    },
+    {
+      "id": "VN1",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.6205176674216237,
+      "acop_top3": null,
+      "car_top3": 2721,
+      "acop_vecini": null,
+      "car_vecini": 5421,
+      "acop_top9": null,
+      "car_top9": 7034
+    },
+    {
+      "id": "VN2",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.6411291667579262,
+      "acop_top3": null,
+      "car_top3": 2526,
+      "acop_vecini": null,
+      "car_vecini": 3992,
+      "acop_top9": null,
+      "car_top9": 8006
+    },
+    {
+      "id": "VN3",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.6847798702002321,
+      "acop_top3": null,
+      "car_top3": 2845,
+      "acop_vecini": null,
+      "car_vecini": 8596,
+      "acop_top9": null,
+      "car_top9": 8606
+    }
+  ],
+  "metrici": {
+    "usor": {
+      "n": 4,
+      "hit@1": 0.75,
+      "hit@3": 0.75,
+      "hit@5": 0.75,
+      "MRR": 0.75
+    },
+    "mediu": {
+      "n": 4,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "hit@5": 1.0,
+      "MRR": 1.0
+    },
+    "greu": {
+      "n": 4,
+      "hit@1": 0.5,
+      "hit@3": 0.5,
+      "hit@5": 0.75,
+      "MRR": 0.55
+    },
+    "total": {
+      "n": 12,
+      "hit@1": 0.75,
+      "hit@3": 0.75,
+      "hit@5": 0.8333333333333334,
+      "MRR": 0.7666666666666666
+    },
+    "capcane": {
+      "n": 3,
+      "scor_top1_mediu_capcane": 0.6488089014599273,
+      "scor_top1_mediu_normale": 0.7339550283934191
+    },
+    "acoperire": {
+      "usor": {
+        "acop_top3": 0.75,
+        "acop_vecini": 0.75,
+        "acop_top9": 1.0,
+        "car_top3": 2795.5,
+        "car_vecini": 7287.75,
+        "car_top9": 8161.75
+      },
+      "mediu": {
+        "acop_top3": 1.0,
+        "acop_vecini": 1.0,
+        "acop_top9": 1.0,
+        "car_top3": 2696.5,
+        "car_vecini": 6848.5,
+        "car_top9": 8064.75
+      },
+      "greu": {
+        "acop_top3": 0.5,
+        "acop_vecini": 0.5,
+        "acop_top9": 1.0,
+        "car_top3": 2810.5,
+        "car_vecini": 6818.75,
+        "car_top9": 8101.5
+      },
+      "TOTAL": {
+        "acop_top3": 0.75,
+        "acop_vecini": 0.75,
+        "acop_top9": 1.0,
+        "car_top3": 2767.5,
+        "car_vecini": 6985.0,
+        "car_top9": 8109.333333333333
+      },
+      "capcane": {
+        "car_top3": 2697.3333333333335,
+        "car_vecini": 6003.0,
+        "car_top9": 7882.0
+      }
+    }
+  }
+}

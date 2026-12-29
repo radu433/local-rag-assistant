@@ -1,0 +1,254 @@
+[
+  {
+    "id": "U01",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that the pass statement does nothing and is used as a placeholder for a function body or conditional body, but it mentions a page number which is irrelevant and not in the reference answer. The main point is preserved without contradiction.",
+    "timp": 15.957676
+  },
+  {
+    "id": "U02",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that `set()` is used for an empty set and clarifies that `{}` creates a dictionary, matching the reference answer's main point without contradiction. The mention of 'page 37' is extra but does not affect the main point.",
+    "timp": 15.220175
+  },
+  {
+    "id": "U03",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the `//` operator as performing floor division and matches the reference answer's main point without contradicting it. The mention of 'page 11' is extra information but does not change the main point.",
+    "timp": 15.005978
+  },
+  {
+    "id": "U04",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the % operator as returning the remainder of a division and provides an example (17 % 3 = 2) which matches the reference answer. The mention of page 9 is extra information but does not contradict the main point.",
+    "timp": 15.591832
+  },
+  {
+    "id": "U05",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the full form of EAFP and explains it as a coding style that assumes valid keys/attributes and catches exceptions. It adds that this approach uses many try and except statements, which is a minor detail not in the reference but doesn't contradict. The reference mentions page 116, but the answer says 'the information is found on page 116' which is extra but acceptable.",
+    "timp": 24.160419
+  },
+  {
+    "id": "U06",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the meaning of LBYL and aligns with the reference answer's description of it as a coding style that tests for pre-conditions before making calls or lookups. It also mentions the contrast with EAFP, which is not in the reference answer but does not contradict it. The reference answer does not mention race conditions, but the answer's inclusion of this detail is extra information that does not change the main point. The page number is ignored per the rules.",
+    "timp": 28.9889
+  },
+  {
+    "id": "U07",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer mentions the primary prompt as three greater-than signs (>>>), which matches the reference answer. It also correctly states that continuation lines use the secondary prompt (three dots (...)), though the reference answer does not explicitly mention continuation lines. The answer adds page numbers (6 and 111), which are not in the reference answer but are acceptable as extra information. The reference answer specifies that continuation lines use the secondary prompt, but the answer does not explicitly state this part. However, the main point about the primary prompt being three greater-than signs is correct.",
+    "timp": 25.858604
+  },
+  {
+    "id": "U08",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies `len()` as the built-in function that returns the length of a string, which matches the reference answer. The mention of page 123 and section 'None' is extra information but does not contradict the main point.",
+    "timp": 15.243444
+  },
+  {
+    "id": "U09",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the method `append(x)` as adding an item to the end of a list and mentions it is described on page 31, which matches the reference answer without contradiction.",
+    "timp": 12.73538
+  },
+  {
+    "id": "U10",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer to grade matches the main point of the reference answer and adds extra information that is true and does not contradict the reference. The mention of page number 21 is irrelevant to the meaning and can be ignored as per the rules.",
+    "timp": 14.072215
+  },
+  {
+    "id": "U11",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the `re` module as providing regular expression tools and mentions it is used for advanced string processing, which aligns with the reference answer. The reference answer states 'The re module.' and the answer adds context about its use without contradicting or missing essential information.",
+    "timp": 15.623291
+  },
+  {
+    "id": "U12",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the venv module as the one used to create virtual environments, which matches the reference answer. It also mentions that this is on page 97, which is extra information but does not contradict the reference answer.",
+    "timp": 17.013474
+  },
+  {
+    "id": "M01",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains the precedence of `**` over unary minus and provides the correct example for getting 9. It mentions the page number, but the reference answer does not specify a page number, so this is extra information that doesn't contradict the main point.",
+    "timp": 24.733123
+  },
+  {
+    "id": "M02",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains that the with keyword ensures proper file closure even with exceptions and mentions the code brevity compared to try-finally. It also adds extra context about explicit close calls and garbage collection, which is true but not in the reference answer. The main points match without contradiction.",
+    "timp": 24.610498
+  },
+  {
+    "id": "M03",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies that str() provides human-readable output and repr() provides interpreter-readable output, including the note about SyntaxError and string handling. It also mentions the page number which is extra but acceptable. The reference answer's main point is covered without contradiction.",
+    "timp": 20.404674
+  },
+  {
+    "id": "M04",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that the else clause runs when the loop terminates by exhausting the sequence and not when terminated by a break statement, matching the reference answer's main point. The mention of 'page number 21' is extra information but does not contradict the main point.",
+    "timp": 16.826927
+  },
+  {
+    "id": "M05",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the problem of shared mutable lists and the fix using None and creating the list inside the function, matching the reference answer's main points without contradiction.",
+    "timp": 14.871456
+  },
+  {
+    "id": "M06",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that `range(5)` generates 0, 1, 2, 3, 4 and mentions that the end point is not included, which aligns with the reference answer. It also correctly notes that `range` returns an iterable object, not a list. The reference answer specifies that the end point is never part of the generated sequence, and the answer confirms this without contradiction. The mention of pages 20 and 21 is extra information but does not change the main point.",
+    "timp": 26.815276
+  },
+  {
+    "id": "M07",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that Python strings are immutable and that assigning to an index causes a TypeError, with an example and a solution for creating a new string. It matches the reference answer's main points without contradiction.",
+    "timp": 16.594265
+  },
+  {
+    "id": "M08",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains the inefficiency of lists for queue operations at the beginning and mentions the shifting overhead, aligning with the reference answer's main points without contradicting it.",
+    "timp": 25.365609
+  },
+  {
+    "id": "M09",
+    "dificultate": "mediu",
+    "verdict": "partial",
+    "motiv": "The answer correctly identifies mutability and syntax differences but misses the point about homogeneous vs heterogeneous elements and the reference to accessing via indexing/unpacking. The reference answer emphasizes that tuples are for heterogeneous elements and accessed by unpacking/indexing, while lists are homogeneous and accessed by iterating. The answer mentions usage but doesn't cover the key distinction in element types and access methods as per the reference.",
+    "timp": 35.159233
+  },
+  {
+    "id": "M10",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer to grade includes the main point from the reference answer (named after Monty Python's Flying Circus and not related to reptiles) and adds extra information about documentation references, which is true but not part of the reference answer. Since the extra information doesn't contradict the main point and the main point is covered, it's correct.",
+    "timp": 23.374069
+  },
+  {
+    "id": "M11",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer to grade matches the reference answer in meaning, including the key points about execution regardless of exceptions, before leaving the try statement, and handling break/continue/return. It adds extra detail about 'on the way out' which is consistent with the reference but does not contradict or miss essential parts.",
+    "timp": 27.326397
+  },
+  {
+    "id": "M12",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains that modules are imported once per session and mentions the need to restart or use importlib.reload(). It also includes the page number which is irrelevant but doesn't contradict the reference answer.",
+    "timp": 17.591425
+  },
+  {
+    "id": "G01",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly describes using virtual environments to isolate library versions, matches the reference answer's main point, and includes a reference to the tutorial page which is acceptable as extra information.",
+    "timp": 16.722257
+  },
+  {
+    "id": "G02",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains that using `if __name__ == \"__main__\":` allows the file to run directly and be importable, and mentions the page number which is irrelevant per rules. The main point matches the reference answer without contradiction.",
+    "timp": 24.045086
+  },
+  {
+    "id": "G03",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains that floating-point numbers cannot be represented exactly in binary, leading to rounding errors, which aligns with the reference answer. It mentions that 0.1 is an approximation of 1/10 in binary, which is consistent with the reference answer's point about binary fractions. The reference answer specifies that the stored value is an approximation, and summing three approximations does not yield exactly 0.3. The answer also references pages 106 and 107, but the rules state to ignore page numbers, so this is acceptable. The answer does not contradict the reference answer and covers the main point without adding incorrect information.",
+    "timp": 42.362356
+  },
+  {
+    "id": "G04",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies using `round()` for comparison and mentions the `Decimal` module as an alternative, which aligns with the reference answer's emphasis on post-rounding and avoiding binary floating-point issues. The reference answer specifies post-rounding, and the answer provides a valid example with `round()` and mentions `Decimal` without contradicting the main point.",
+    "timp": 19.256258
+  },
+  {
+    "id": "G05",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the `Decimal` datatype from the `decimal` module as the solution for money calculations, emphasizes exact decimal representation, and explains the importance for financial applications and avoiding rounding errors. It aligns with the reference answer's main points without contradicting or missing essential information.",
+    "timp": 14.915652
+  },
+  {
+    "id": "G06",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer to grade includes the main points from the reference answer (poorly readable code, unknown set of names, hiding defined variables) and adds extra context about packages and `__all__` which is true but not in the reference answer. The extra information does not contradict the reference answer and doesn't change the main point.",
+    "timp": 19.349997
+  },
+  {
+    "id": "G07",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies using `zip()` to loop over two lists and mentions the example context, but includes an extra detail about a page number that is not in the reference answer. The reference answer does not mention page numbers, so this is extra information but does not contradict the main point.",
+    "timp": 16.472381
+  },
+  {
+    "id": "G08",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the use of `enumerate()` to get both position and value, provides an example, and mentions the page number. The reference answer specifies the syntax `for i, v in enumerate(sequence)`, which matches the answer's explanation. The answer adds context about `items()` from dictionaries, which is extra but true and doesn't contradict the reference. The page number reference is ignored per rules.",
+    "timp": 28.137317
+  },
+  {
+    "id": "G09",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer mentions the correct key difference (using yield) and the state preservation feature, but includes extra page numbers which are not part of the reference answer. The reference answer does not mention page numbers, so this is extra information that is fine as long as it doesn't contradict the main point.",
+    "timp": 27.666039
+  },
+  {
+    "id": "G10",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains that class variables are shared across instances and gives an example of how modifications affect all instances, matching the reference answer's main point without contradiction.",
+    "timp": 17.932926
+  },
+  {
+    "id": "G11",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that `self` is not a reserved keyword in Python and explains it as a convention with no special meaning, matching the reference answer's main point. The reference answer mentions that naming the first method argument `self` is a convention with no special meaning, and the answer includes this information without contradiction.",
+    "timp": 26.211085
+  },
+  {
+    "id": "G12",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies that modifying the original list while iterating is problematic and suggests creating a new list or using list comprehensions as alternatives, which aligns with the reference answer's main point of avoiding direct modification and using copies or new lists. It does not contradict the reference answer and provides valid examples that are consistent with the recommended approach.",
+    "timp": 18.625334
+  }
+]

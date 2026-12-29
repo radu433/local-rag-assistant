@@ -1,0 +1,50 @@
+{
+  "calibrare": {
+    "n": 24,
+    "acord_exact": 0.8333333333333334,
+    "acord_binar": 0.8333333333333334,
+    "matrice": {
+      "correct": {
+        "correct": 20,
+        "partial": 2,
+        "incorrect": 0
+      },
+      "partial": {
+        "correct": 2,
+        "partial": 0,
+        "incorrect": 0
+      },
+      "incorrect": {
+        "correct": 0,
+        "partial": 0,
+        "incorrect": 0
+      }
+    }
+  },
+  "stricate": {
+    "n": 10,
+    "prinse": 10,
+    "pe_tip": {
+      "opus": [
+        3,
+        3
+      ],
+      "subtil": [
+        4,
+        4
+      ],
+      "alta_intrebare": [
+        1,
+        1
+      ],
+      "alta_solutie": [
+        1,
+        1
+      ],
+      "refuz": [
+        1,
+        1
+      ]
+    }
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "rezultate": [
+    {
+      "id": "U01",
+      "dificultate": "usor",
+      "pozitie": 1,
+      "scor_top1": 0.8099987993849045
+    },
+    {
+      "id": "U02",
+      "dificultate": "usor",
+      "pozitie": 1,
+      "scor_top1": 0.789098605091793
+    },
+    {
+      "id": "U03",
+      "dificultate": "usor",
+      "pozitie": 2,
+      "scor_top1": 0.6896845672666815
+    },
+    {
+      "id": "U04",
+      "dificultate": "usor",
+      "pozitie": 5,
+      "scor_top1": 0.6786529188092382
+    },
+    {
+      "id": "U05",
+      "dificultate": "usor",
+      "pozitie": null,
+      "scor_top1": 0.518698294457892
+    },
+    {
+      "id": "U06",
+      "dificultate": "usor",
+      "pozitie": 2,
+      "scor_top1": 0.5619376277830627
+    },
+    {
+      "id": "U07",
+      "dificultate": "usor",
+      "pozitie": 1,
+      "scor_top1": 0.7951667060019051
+    },
+    {
+      "id": "U08",
+      "dificultate": "usor",
+      "pozitie": null,
+      "scor_top1": 0.641067838606379
+    },
+    {
+      "id": "U09",
+      "dificultate": "usor",
+      "pozitie": 1,
+      "scor_top1": 0.7632424453261508
+    },
+    {
+      "id": "U10",
+      "dificultate": "usor",
+      "pozitie": 1,
+      "scor_top1": 0.7282618013962551
+    },
+    {
+      "id": "U11",
+      "dificultate": "usor",
+      "pozitie": 1,
+      "scor_top1": 0.7557429934834285
+    },
+    {
+      "id": "U12",
+      "dificultate": "usor",
+      "pozitie": 1,
+      "scor_top1": 0.7782437203798713
+    },
+    {
+      "id": "M01",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.6870684385461334
+    },
+    {
+      "id": "M02",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.6885849238707602
+    },
+    {
+      "id": "M03",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.8612253446124188
+    },
+    {
+      "id": "M04",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.7924808877178082
+    },
+    {
+      "id": "M05",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.7239074239795311
+    },
+    {
+      "id": "M06",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.7632981570284056
+    },
+    {
+      "id": "M07",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.7583585808633129
+    },
+    {
+      "id": "M08",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.7226757575130405
+    },
+    {
+      "id": "M09",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.780390983015532
+    },
+    {
+      "id": "M10",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.8232018882063102
+    },
+    {
+      "id": "M11",
+      "dificultate": "mediu",
+      "pozitie": 1,
+      "scor_top1": 0.7525221143910873
+    },
+    {
+      "id": "M12",
+      "dificultate": "mediu",
+      "pozitie": 2,
+      "scor_top1": 0.724075468989363
+    },
+    {
+      "id": "G01",
+      "dificultate": "greu",
+      "pozitie": 1,
+      "scor_top1": 0.7035167824900775
+    },
+    {
+      "id": "G02",
+      "dificultate": "greu",
+      "pozitie": null,
+      "scor_top1": 0.7250333842011759
+    },
+    {
+      "id": "G03",
+      "dificultate": "greu",
+      "pozitie": 1,
+      "scor_top1": 0.6756921726850349
+    },
+    {
+      "id": "G04",
+      "dificultate": "greu",
+      "pozitie": 2,
+      "scor_top1": 0.7107591589799247
+    },
+    {
+      "id": "G05",
+      "dificultate": "greu",
+      "pozitie": 5,
+      "scor_top1": 0.7684952822964976
+    },
+    {
+      "id": "G06",
+      "dificultate": "greu",
+      "pozitie": 2,
+      "scor_top1": 0.7256403273469098
+    },
+    {
+      "id": "G07",
+      "dificultate": "greu",
+      "pozitie": 1,
+      "scor_top1": 0.7549716273581716
+    },
+    {
+      "id": "G08",
+      "dificultate": "greu",
+      "pozitie": 1,
+      "scor_top1": 0.7530093046873774
+    },
+    {
+      "id": "G09",
+      "dificultate": "greu",
+      "pozitie": 1,
+      "scor_top1": 0.7443698141232595
+    },
+    {
+      "id": "G10",
+      "dificultate": "greu",
+      "pozitie": 1,
+      "scor_top1": 0.7538757778195737
+    },
+    {
+      "id": "G11",
+      "dificultate": "greu",
+      "pozitie": 2,
+      "scor_top1": 0.6729914059236227
+    },
+    {
+      "id": "G12",
+      "dificultate": "greu",
+      "pozitie": 4,
+      "scor_top1": 0.6926223293614354
+    },
+    {
+      "id": "N01",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.6404643475035872
+    },
+    {
+      "id": "N02",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.5575546682553981
+    },
+    {
+      "id": "N03",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.6052755676006036
+    },
+    {
+      "id": "N04",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.6461782593819322
+    },
+    {
+      "id": "N05",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.7188381117773925
+    },
+    {
+      "id": "N06",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.6497311047516645
+    },
+    {
+      "id": "N07",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.706583023009158
+    },
+    {
+      "id": "N08",
+      "dificultate": "fara_raspuns",
+      "pozitie": null,
+      "scor_top1": 0.5717285121452116
+    }
+  ],
+  "metrici": {
+    "usor": {
+      "n": 12,
+      "hit@1": 0.5833333333333334,
+      "hit@3": 0.75,
+      "hit@5": 0.8333333333333334,
+      "MRR": 0.6833333333333332
+    },
+    "mediu": {
+      "n": 12,
+      "hit@1": 0.9166666666666666,
+      "hit@3": 1.0,
+      "hit@5": 1.0,
+      "MRR": 0.9583333333333334
+    },
+    "greu": {
+      "n": 12,
+      "hit@1": 0.5,
+      "hit@3": 0.75,
+      "hit@5": 0.9166666666666666,
+      "MRR": 0.6625
+    },
+    "total": {
+      "n": 36,
+      "hit@1": 0.6666666666666666,
+      "hit@3": 0.8333333333333334,
+      "hit@5": 0.9166666666666666,
+      "MRR": 0.7680555555555555
+    },
+    "capcane": {
+      "n": 8,
+      "scor_top1_mediu_capcane": 0.6370441993031185,
+      "scor_top1_mediu_normale": 0.7296823237220645
+    }
+  }
+}

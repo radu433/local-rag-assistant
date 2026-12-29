@@ -1,0 +1,254 @@
+[
+  {
+    "id": "U01",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that the `pass` statement does nothing and is used as a placeholder when no action is needed, which aligns with the reference answer. The mention of 'page number 22' is extra information but does not contradict the main point.",
+    "timp": 16.224263
+  },
+  {
+    "id": "U02",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that `set()` is used for an empty set and clarifies that `{}` creates a dictionary, matching the reference answer's main point without contradiction. The mention of 'page 37' is extra but does not affect the main point.",
+    "timp": 15.303922
+  },
+  {
+    "id": "U03",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the `//` operator as performing floor division and provides the example 17 // 3 = 5, which matches the reference answer. The mention of page 117 is extra information but does not contradict the main point.",
+    "timp": 14.847504
+  },
+  {
+    "id": "U04",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the % operator as returning the remainder of division and mentions it is used with integers like 17 and 3, which aligns with the reference answer. The reference answer specifies 17 % 3 is 2 as an example, but the answer's mention of page 9 is irrelevant to the meaning and does not contradict the main point.",
+    "timp": 18.179911
+  },
+  {
+    "id": "U05",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly states the full form of EAFP and aligns with the reference answer's description of it being a coding style that assumes valid keys/attributes exist and catches exceptions. The mention of page 116 is extra information but does not contradict the reference answer.",
+    "timp": 15.696227
+  },
+  {
+    "id": "U06",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the meaning of LBYL and provides the context of it being a coding style that tests pre-conditions before making calls or lookups, which matches the reference answer. It also mentions the contrast with EAFP, which is not in the reference answer but does not contradict it. The reference answer does not mention page numbers, so the page number reference is extra information and fine.",
+    "timp": 20.074444
+  },
+  {
+    "id": "U07",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the primary prompt as three greater-than signs (>>>), which matches the reference answer. It also mentions that continuation lines use the secondary prompt (three dots (...)), which is consistent with the reference answer. The reference answer specifies that continuation lines use the secondary prompt, three dots (...), and the answer correctly states this without contradiction. The additional detail about page 6 is extra information but does not contradict the main point.",
+    "timp": 21.588792
+  },
+  {
+    "id": "U08",
+    "dificultate": "usor",
+    "verdict": "incorrect",
+    "motiv": "The reference answer states that the built-in function for string length is len(), but the answer to grade claims it doesn't know based on the provided context.",
+    "timp": 10.528612
+  },
+  {
+    "id": "U09",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the method `list.append(x)` as adding an item to the end of a list and mentions it is described on page 31, which is consistent with the reference answer.",
+    "timp": 11.624842999
+  },
+  {
+    "id": "U10",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that the break statement breaks out of the innermost enclosing for or while loop, which matches the reference answer. It also adds extra information about terminating the loop early and the else clause, which is true but not part of the reference answer. The mention of page number 21 is irrelevant and should be ignored as per the rules.",
+    "timp": 17.562592
+  },
+  {
+    "id": "U11",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the `re` module as providing regular expression tools and mentions it is used for advanced string processing, which aligns with the reference answer. The reference answer states 'The re module.' and the answer adds context about its use without contradicting or missing essential information.",
+    "timp": 13.592332
+  },
+  {
+    "id": "U12",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the venv module as the tool for creating virtual environments and mentions it is used for both creating and managing environments, which aligns with the reference answer. It also adds a page number reference which is not in the reference answer but does not contradict it.",
+    "timp": 14.519778
+  },
+  {
+    "id": "M01",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains the precedence of `**` over unary minus and provides the correct example for getting 9. It mentions the page number which is extra but does not contradict the reference answer.",
+    "timp": 15.460892999
+  },
+  {
+    "id": "M02",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer to grade matches the reference answer in meaning, including the key points about proper closure even with exceptions and shorter syntax compared to try-finally. The mention of page number is ignored per rules.",
+    "timp": 13.752695
+  },
+  {
+    "id": "M03",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the main difference between str() and repr() as human-readable vs. interpreter-readable, and mentions that for objects without a human-readable representation they return the same value. However, the reference answer does not mention anything about objects without a human-readable representation, so this extra information is fine but not essential. The page number is extra information that should be ignored.",
+    "timp": 19.674912
+  },
+  {
+    "id": "M04",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that the else clause runs when the loop terminates by exhaustion or condition becoming false, but the reference answer specifies 'exhausting the sequence' as the termination condition, not 'condition becoming false'. The answer mentions 'condition becoming false' which is not in the reference answer, but the main point about not running on break is correct. The reference answer does not mention 'condition becoming false', so the answer adds extra information that is not in the reference answer but does not contradict the main point.",
+    "timp": 22.833664
+  },
+  {
+    "id": "M05",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies that using a list as a default argument causes sharing between calls and accumulation, and mentions the default is evaluated once at function definition. It also references page 24, which is fine as extra info. The reference answer specifies the fix with using None and creating the list inside, but the answer doesn't mention the fix. However, the main point about the problem is covered without contradiction.",
+    "timp": 21.598308
+  },
+  {
+    "id": "M07",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that Python strings are immutable and that assigning to an index causes a TypeError, which matches the reference answer. It also provides an example and mentions that slicing also causes a TypeError, which is consistent with the reference answer's main point about immutability and the need to create a new string.",
+    "timp": 17.657687
+  },
+  {
+    "id": "M08",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains why lists are inefficient for queue operations (shifting elements at the beginning) and aligns with the reference answer's main point about using deque for better performance. It does not contradict the reference answer and covers the essential reason without adding incorrect details.",
+    "timp": 15.555798
+  },
+  {
+    "id": "M09",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies that tuples are immutable and lists are mutable, and mentions that tuples are often used for heterogeneous sequences while lists are for homogeneous sequences. It also adds that tuples cannot be assigned to individual items but lists can, which is a minor detail not in the reference answer but does not contradict it. The reference answer emphasizes that tuples are accessed by unpacking or indexing and lists by iterating, but the answer's additional detail about assignment is true and does not change the main point.",
+    "timp": 22.138202999
+  },
+  {
+    "id": "M10",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer to grade matches the reference answer in meaning and adds a page number reference which is allowed as extra information.",
+    "timp": 10.032117
+  },
+  {
+    "id": "M11",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer to grade matches the reference answer in meaning, including the key points about execution regardless of exceptions and being executed when leaving via break, continue, or return. The mention of page number 66 is extra information but does not contradict the main point.",
+    "timp": 15.749808
+  },
+  {
+    "id": "M12",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that modules are imported once per session and mentions the need to restart or use importlib.reload(). It also includes the page number (45) which is extra but not contradictory. The reference answer specifies 'restart the interpreter or use import. The answer uses `importlib.reload(modulename)` which is correct. The page number is extra information but does not change the main point.",
+    "timp": 19.840462
+  },
+  {
+    "id": "G01",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies using a virtual environment to isolate library versions, matches the reference answer's main point, and mentions the page number which is acceptable as extra information. The reference answer specifies 'separate virtual environment for each application', which the answer implies by saying 'each project operates in its own isolated environment'.",
+    "timp": 16.653068
+  },
+  {
+    "id": "G02",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains that placing code under `if __name__ == \"__main__\":` allows the file to run directly and be importable, matching the reference answer's main point. It also mentions the page number, which is ignored per rules.",
+    "timp": 16.966525
+  },
+  {
+    "id": "G03",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer mentions the correct reason (binary floating-point cannot represent 0.1 exactly) and includes a page number which is extra but not contradictory. The reference answer focuses on binary fractions and approximations, which the answer covers without contradiction.",
+    "timp": 16.200136
+  },
+  {
+    "id": "G04",
+    "dificultate": "greu",
+    "verdict": "partial",
+    "motiv": "The answer correctly describes using the round() function to compare floating-point results after rounding, but it mentions that pre-rounding inputs does not help, which contradicts the reference answer's emphasis on post-rounding. The reference answer specifies post-rounding as the solution, while the answer's example uses rounding after calculation (post-rounding), but the phrase 'This approach is detailed on page 1` is irrelevant and the reference answer does not mention page numbers.",
+    "timp": 23.495587
+  },
+  {
+    "id": "G05",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer mentions the decimal module and its use for exact decimal representation, which aligns with the reference answer. It also notes that the module is mentioned on page 107, which is extra information but does not contradict the reference answer.",
+    "timp": 13.75364
+  },
+  {
+    "id": "G06",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer to grade includes the main points from the reference answer: it mentions importing all names (except those starting with an underscore), hiding previously defined variables, and the issue of unknown names. It also adds context about Python programmers avoiding this practice, which is extra but true. The reference answer focuses on unknown names hiding existing names and poor readability, which the answer covers without contradiction.",
+    "timp": 20.096222
+  },
+  {
+    "id": "G07",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly describes using zip() to loop over two lists simultaneously and provides an example. It mentions the page number which is extra but does not contradict the reference answer.",
+    "timp": 15.161202
+  },
+  {
+    "id": "G08",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies using `enumerate()` and provides an example, matching the reference answer's main point without contradiction.",
+    "timp": 14.394037
+  },
+  {
+    "id": "G09",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly describes the key differences between generators and regular functions, including the use of `yield`, the automatic creation of `__iter__()` and `__`next__()` methods, saving of local variables and execution state, and the automatic raising of `StopIteration`.",
+    "timp": 19.818397
+  },
+  {
+    "id": "G10",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains that class variables are shared across instances and provides an example with dogs, matching the reference answer's main point without contradiction.",
+    "timp": 15.203384
+  },
+  {
+    "id": "G11",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that `self` is not a reserved keyword in Python and explains it as a convention with no special meaning, matching the reference answer's main point. The reference answer mentions that naming the first method argument `self` is a convention with no special meaning to Python, and the answer includes this information along with a citation to a page number which is acceptable as extra information.",
+    "timp": 19.532814
+  },
+  {
+    "id": "M06",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that `range(5)` generates 0, 1, 2, 3, 4 and mentions that the end point is not included, which matches the reference answer. It also adds that `range(5)` generates 5 values and refers to legal indices for a sequence of length 5, which is consistent with the reference answer's point about the end point not being included. The reference answer specifies that `range` returns an iterable object, not a list, but the answer does not mention this. However, extra information that is true and does not contradict the main point is acceptable. The answer correctly identifies the sequence and the fact that the end point is excluded, so it is correct.",
+    "timp": 48.087753
+  },
+  {
+    "id": "G12",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the need to make a copy of the sequence to avoid modifying it while iterating, and specifies using slice notation like `words[:]`, which aligns with the reference answer. It does not contradict the reference answer and includes the main point without adding incorrect information.",
+    "timp": 18.007668
+  }
+]

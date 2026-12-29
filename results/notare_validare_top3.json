@@ -1,0 +1,11 @@
+{
+  "refuz_capcane": 1.0,
+  "refuz_normale": 0.08333333333333333,
+  "cu_citare": 0.75,
+  "citare_stricta": 0.6666666666666666,
+  "citare_toleranta": 0.6666666666666666,
+  "citare_context": 1.0,
+  "tokeni_prompt": 847.3333333333334,
+  "timp_mediu": 21.1593078,
+  "trunchiate": 0
+}

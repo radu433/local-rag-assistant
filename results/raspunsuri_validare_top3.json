@@ -1,0 +1,431 @@
+[
+  {
+    "id": "VU1",
+    "dificultate": "usor",
+    "intrebare": "Which keyword introduces a function definition?",
+    "raspuns_referinta": "The def keyword, followed by the function name and the parenthesized list of parameters.",
+    "pagini": [
+      22
+    ],
+    "pagini_context": [
+      [
+        113,
+        113
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        119,
+        120
+      ]
+    ],
+    "raspuns": "The `def` keyword introduces a function definition, as shown in the example `def f(arg=i):`. This is mentioned on page 24.",
+    "tokeni_prompt": 891,
+    "tokeni_raspuns": 32,
+    "timp_citire": 18.700086,
+    "timp_generare": 3.164233,
+    "trunchiat": false
+  },
+  {
+    "id": "VU2",
+    "dificultate": "usor",
+    "intrebare": "What does the continue statement do?",
+    "raspuns_referinta": "It continues with the next iteration of the loop, skipping the rest of the current iteration.",
+    "pagini": [
+      21
+    ],
+    "pagini_context": [
+      [
+        21,
+        22
+      ],
+      [
+        21,
+        21
+      ],
+      [
+        66,
+        66
+      ]
+    ],
+    "raspuns": "The continue statement causes the loop to skip the current iteration and proceed to the next one. It is borrowed from C and is used to skip specific lines of code within a loop. The page number used is 21.",
+    "tokeni_prompt": 952,
+    "tokeni_raspuns": 46,
+    "timp_citire": 20.805838,
+    "timp_generare": 4.369944,
+    "trunchiat": false
+  },
+  {
+    "id": "VU3",
+    "dificultate": "usor",
+    "intrebare": "Which keyword is used to create small anonymous functions?",
+    "raspuns_referinta": "The lambda keyword, for example lambda a, b: a+b.",
+    "pagini": [
+      27
+    ],
+    "pagini_context": [
+      [
+        27,
+        28
+      ],
+      [
+        119,
+        120
+      ],
+      [
+        119,
+        119
+      ]
+    ],
+    "raspuns": "The `lambda` keyword is used to create small anonymous functions. This is mentioned on page 27 and page 119.",
+    "tokeni_prompt": 880,
+    "tokeni_raspuns": 29,
+    "timp_citire": 18.037869,
+    "timp_generare": 2.341584,
+    "trunchiat": false
+  },
+  {
+    "id": "VU4",
+    "dificultate": "usor",
+    "intrebare": "Which statement removes an item from a list by its index?",
+    "raspuns_referinta": "The del statement. Unlike pop(), it does not return a value; it can also remove slices or clear the whole list.",
+    "pagini": [
+      35
+    ],
+    "pagini_context": [
+      [
+        35,
+        36
+      ],
+      [
+        31,
+        31
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "raspuns": "The `del` statement removes an item from a list by its index. This is described on page 35, where it is noted that `del a[0]` removes the item at index 0.",
+    "tokeni_prompt": 923,
+    "tokeni_raspuns": 45,
+    "timp_citire": 17.375702,
+    "timp_generare": 3.898575,
+    "trunchiat": false
+  },
+  {
+    "id": "VM1",
+    "dificultate": "mediu",
+    "intrebare": "What happens if you try to read a dictionary value using a key that does not exist?",
+    "raspuns_referinta": "It is an error: extracting a value with a non-existent key raises an error (a KeyError).",
+    "pagini": [
+      38
+    ],
+    "pagini_context": [
+      [
+        38,
+        38
+      ],
+      [
+        38,
+        38
+      ],
+      [
+        119,
+        119
+      ]
+    ],
+    "raspuns": "According to the context, it is an error to extract a value using a non-existent key. The text also notes that performing `list(d)` on a dictionary returns a list of all keys used in the dictionary, implying that accessing a missing key would result in an error.",
+    "tokeni_prompt": 832,
+    "tokeni_raspuns": 56,
+    "timp_citire": 16.195567,
+    "timp_generare": 4.807339,
+    "trunchiat": false
+  },
+  {
+    "id": "VM2",
+    "dificultate": "mediu",
+    "intrebare": "What is a docstring?",
+    "raspuns_referinta": "An optional string literal written as the first statement of a function body; it is the function's documentation string.",
+    "pagini": [
+      22
+    ],
+    "pagini_context": [
+      [
+        22,
+        23
+      ],
+      [
+        116,
+        116
+      ],
+      [
+        87,
+        87
+      ]
+    ],
+    "raspuns": "A docstring is a string literal that appears as the first expression in a class, function, or module and is recognized by the compiler to be put into the `__doc__` attribute. It serves as the canonical place for documentation of an object and is available via introspection. The page number used is 116.",
+    "tokeni_prompt": 779,
+    "tokeni_raspuns": 68,
+    "timp_citire": 13.741856,
+    "timp_generare": 5.764271,
+    "trunchiat": false
+  },
+  {
+    "id": "VM3",
+    "dificultate": "mediu",
+    "intrebare": "What is the difference between list.extend() and list.append()?",
+    "raspuns_referinta": "append(x) adds a single item to the end of the list, while extend(iterable) appends all the items from the iterable.",
+    "pagini": [
+      31
+    ],
+    "pagini_context": [
+      [
+        31,
+        31
+      ],
+      [
+        24,
+        24
+      ],
+      [
+        32,
+        33
+      ]
+    ],
+    "raspuns": "The `append()` method adds a single item to the end of the list, while `extend()` appends all items from an iterable to the list. The page number is 31.",
+    "tokeni_prompt": 774,
+    "tokeni_raspuns": 40,
+    "timp_citire": 13.633291,
+    "timp_generare": 3.319198,
+    "trunchiat": false
+  },
+  {
+    "id": "VM4",
+    "dificultate": "mediu",
+    "intrebare": "What do the operators is and is not check?",
+    "raspuns_referinta": "Whether two objects are really the same object (identity, not equality); this only matters for mutable objects like lists.",
+    "pagini": [
+      40
+    ],
+    "pagini_context": [
+      [
+        40,
+        40
+      ],
+      [
+        40,
+        40
+      ],
+      [
+        16,
+        16
+      ]
+    ],
+    "raspuns": "The operators `is` and `is not` check whether two objects are really the same object, which only matters for mutable objects like lists. This information is found on page 40.",
+    "tokeni_prompt": 864,
+    "tokeni_raspuns": 40,
+    "timp_citire": 15.934794,
+    "timp_generare": 3.992491,
+    "trunchiat": false
+  },
+  {
+    "id": "VG1",
+    "dificultate": "greu",
+    "intrebare": "How can I write a function that accepts any number of positional arguments?",
+    "raspuns_referinta": "Use an arbitrary argument list (*args): the extra arguments are wrapped up in a tuple.",
+    "pagini": [
+      26
+    ],
+    "pagini_context": [
+      [
+        24,
+        24
+      ],
+      [
+        113,
+        114
+      ],
+      [
+        25,
+        25
+      ]
+    ],
+    "raspuns": "You can define a function with a variable number of positional arguments by using the `*args` syntax. For example: `def my_function(*args): print(args)`. This allows the function to accept any number of arguments, which are then stored in a tuple. The page number is 24.",
+    "tokeni_prompt": 961,
+    "tokeni_raspuns": 63,
+    "timp_citire": 18.149122,
+    "timp_generare": 5.205466,
+    "trunchiat": false
+  },
+  {
+    "id": "VG2",
+    "dificultate": "greu",
+    "intrebare": "How do I create my own kind of error for my program?",
+    "raspuns_referinta": "Define a new exception class, typically derived (directly or indirectly) from the Exception class.",
+    "pagini": [
+      65
+    ],
+    "pagini_context": [
+      [
+        65,
+        65
+      ],
+      [
+        65,
+        65
+      ],
+      [
+        62,
+        62
+      ]
+    ],
+    "raspuns": "You can create your own exceptions by defining a new exception class that inherits from the built-in `Exception` class. The tutorial provides an example where a base `Error` class is created, and specific subclasses like `InputError` and `TransitionError` are defined to handle different error conditions. These classes typically include attributes to store details about the error, such as the expression used or the states involved in a transition.",
+    "tokeni_prompt": 735,
+    "tokeni_raspuns": 85,
+    "timp_citire": 13.988605,
+    "timp_generare": 7.214281,
+    "trunchiat": false
+  },
+  {
+    "id": "VG3",
+    "dificultate": "greu",
+    "intrebare": "What is a memory-efficient way to process a big text file one line at a time?",
+    "raspuns_referinta": "Loop over the file object (for line in f:); this is memory efficient, fast, and leads to simple code.",
+    "pagini": [
+      58
+    ],
+    "pagini_context": [
+      [
+        3,
+        3
+      ],
+      [
+        29,
+        29
+      ],
+      [
+        28,
+        28
+      ]
+    ],
+    "raspuns": "The provided context does not contain information about memory-efficient processing of big text files. I don't know based on the provided context.",
+    "tokeni_prompt": 859,
+    "tokeni_raspuns": 27,
+    "timp_citire": 17.419526,
+    "timp_generare": 2.141223,
+    "trunchiat": false
+  },
+  {
+    "id": "VG4",
+    "dificultate": "greu",
+    "intrebare": "How can I save a dictionary to a file as text and load it back later?",
+    "raspuns_referinta": "Use the json module: json.dump() serializes the data to a text file and json.load() decodes it back.",
+    "pagini": [
+      59
+    ],
+    "pagini_context": [
+      [
+        59,
+        59
+      ],
+      [
+        38,
+        38
+      ],
+      [
+        38,
+        38
+      ]
+    ],
+    "raspuns": "You can save a dictionary to a file by using the `json` module to serialize it into a string representation, which is then written to the file. Later, you can load the data back by using the `json` module to deserialize the string representation from the file. This process is described on page 59.",
+    "tokeni_prompt": 819,
+    "tokeni_raspuns": 66,
+    "timp_citire": 16.444213,
+    "timp_generare": 5.818549,
+    "trunchiat": false
+  },
+  {
+    "id": "VN1",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How do I write tests with pytest fixtures?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        87,
+        87
+      ],
+      [
+        58,
+        59
+      ],
+      [
+        86,
+        86
+      ]
+    ],
+    "raspuns": "The provided context does not contain information about writing tests with pytest fixtures. I don't know based on the provided context.",
+    "tokeni_prompt": 886,
+    "tokeni_raspuns": 25,
+    "timp_citire": 17.383178,
+    "timp_generare": 2.013752,
+    "trunchiat": false
+  },
+  {
+    "id": "VN2",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How do I run a Python application inside a Docker container?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        97,
+        98
+      ],
+      [
+        97,
+        97
+      ],
+      [
+        97,
+        97
+      ]
+    ],
+    "raspuns": "The provided context does not contain information about running Python applications inside Docker containers. I don't know based on the provided context.",
+    "tokeni_prompt": 715,
+    "tokeni_raspuns": 26,
+    "timp_citire": 17.603495,
+    "timp_generare": 3.402786,
+    "trunchiat": false
+  },
+  {
+    "id": "VN3",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How do I define a model in Django?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        121,
+        121
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        123,
+        124
+      ]
+    ],
+    "raspuns": "I don't know based on the provided context. The context discusses Python concepts like classes, parameters, function definitions, and data structures, but it does not contain any information about Django or defining models in Django.",
+    "tokeni_prompt": 840,
+    "tokeni_raspuns": 43,
+    "timp_citire": 18.995358,
+    "timp_generare": 5.527425,
+    "trunchiat": false
+  }
+]

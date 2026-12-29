@@ -1,0 +1,86 @@
+[
+  {
+    "id": "VU1",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the `def` keyword as introducing a function definition and provides an example. It also mentions the page number, which is extra information but does not contradict the reference answer.",
+    "timp": 43.299579
+  },
+  {
+    "id": "VU2",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that the continue statement skips the current iteration and proceeds to the next one, which matches the reference answer's main point. It also mentions that it's borrowed from C, which is an extra true detail but doesn't contradict the reference. The reference answer doesn't mention anything about being borrowed from C, but this is extra information that's fine. The page number reference is irrelevant and can be ignored per the rules.",
+    "timp": 27.702295
+  },
+  {
+    "id": "VU3",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the lambda keyword as the tool for creating small anonymous functions, which matches the reference answer. It also mentions the page numbers, but the reference answer does not specify pages, so this is extra information that doesn't contradict the main point.",
+    "timp": 17.31775
+  },
+  {
+    "id": "VU4",
+    "dificultate": "usor",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies the `del` statement as removing an item by index and mentions it removes the item at index 0, which aligns with the reference answer. It also references page 35, which is extra information but does not contradict the main point.",
+    "timp": 20.337196
+  },
+  {
+    "id": "VM1",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly identifies that accessing a non-existent key in a dictionary raises an error (KeyError), which aligns with the reference answer. It also mentions the context of `list(d)` returning keys, which is relevant but not essential to the main point. The answer does not contradict the reference answer and includes accurate extra information.",
+    "timp": 28.451227
+  },
+  {
+    "id": "VM2",
+    "dificultate": "mediu",
+    "verdict": "partial",
+    "motiv": "The answer mentions that docstrings appear as the first expression in a class, function, or module, which is accurate, but the reference answer specifies they are the first statement of a function body. The answer also mentions they are recognized by the compiler and available via introspection, which is extra but true. However, the reference answer says 'optional' and 'function's documentation string', while the answer says 'first expression' (which is incorrect for Python, as it's a statement, not an expression) and doesn't mention it's optional. The answer also includes a page number (116) which is irrelevant and not in the reference answer.",
+    "timp": 36.041211
+  },
+  {
+    "id": "VM3",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states the main difference between append and extend without contradicting the reference answer. It mentions that append adds a single item and extend appends all items from an iterable, which matches the reference answer. The extra detail about the page number (31) is irrelevant to the meaning and does not change the main point.",
+    "timp": 22.271359
+  },
+  {
+    "id": "VM4",
+    "dificultate": "mediu",
+    "verdict": "correct",
+    "motiv": "The answer correctly states that `is` and `is not` check for object identity (same object) and mentions that this only matters for mutable objects like lists, which matches the reference answer. The extra detail about page 40 is irrelevant to the meaning and does not change the main point.",
+    "timp": 20.453147
+  },
+  {
+    "id": "VG1",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly explains the use of *args for arbitrary positional arguments and mentions that they are stored in a tuple, matching the reference answer's main point. The mention of page number 24 is extra information but does not contradict the reference answer.",
+    "timp": 19.307152
+  },
+  {
+    "id": "VG2",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly describes creating a custom exception by inheriting from Exception and mentions the tutorial example with specific subclasses and attributes. It aligns with the reference answer without contradicting it.",
+    "timp": 21.397483
+  },
+  {
+    "id": "VG3",
+    "dificultate": "greu",
+    "verdict": "incorrect",
+    "motiv": "The answer claims the context doesn't have information about memory-efficient processing, but the question is about the Python Tutorial, which does cover this topic. The reference answer specifies the correct method (looping over the file object), so the answer contradicts the reference by saying it doesn't know.",
+    "timp": 21.371681
+  },
+  {
+    "id": "VG4",
+    "dificultate": "greu",
+    "verdict": "correct",
+    "motiv": "The answer correctly describes the process of saving and loading a dictionary using the json module, matches the reference answer's main point, and mentions page 59 which is extra information but does not contradict the reference answer.",
+    "timp": 21.941369
+  }
+]

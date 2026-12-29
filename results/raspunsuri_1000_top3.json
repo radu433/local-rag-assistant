@@ -1,0 +1,1264 @@
+[
+  {
+    "id": "U01",
+    "dificultate": "usor",
+    "intrebare": "What does the pass statement do?",
+    "raspuns_referinta": "It does nothing. It is used when a statement is required syntactically but the program requires no action, for example as a placeholder for a function body or in a minimal class.",
+    "pagini": [
+      22
+    ],
+    "pagini_context": [
+      [
+        22,
+        22
+      ],
+      [
+        66,
+        66
+      ],
+      [
+        62,
+        63
+      ]
+    ],
+    "raspuns": "The `pass` statement does nothing and is used when a statement is required syntactically but no action is needed. It can also serve as a placeholder for a function or conditional body in new code. The page number is 22.",
+    "tokeni_prompt": 847,
+    "tokeni_raspuns": 50,
+    "timp_citire": 26.817513,
+    "timp_generare": 6.823734,
+    "trunchiat": false
+  },
+  {
+    "id": "U02",
+    "dificultate": "usor",
+    "intrebare": "How do you create an empty set in Python?",
+    "raspuns_referinta": "With set(). Using {} creates an empty dictionary, not a set.",
+    "pagini": [
+      37
+    ],
+    "pagini_context": [
+      [
+        37,
+        37
+      ],
+      [
+        79,
+        79
+      ],
+      [
+        36,
+        37
+      ]
+    ],
+    "raspuns": "You can create an empty set using the `set()` function, not curly braces `{}`. The context states that `{}` creates an empty dictionary, while `set()` creates an empty set. This information is found on page 37.",
+    "tokeni_prompt": 895,
+    "tokeni_raspuns": 50,
+    "timp_citire": 24.493154,
+    "timp_generare": 6.762002,
+    "trunchiat": false
+  },
+  {
+    "id": "U03",
+    "dificultate": "usor",
+    "intrebare": "Which operator performs floor division in Python?",
+    "raspuns_referinta": "The // operator. It discards the fractional part and returns an integer result (for example 17 // 3 is 5).",
+    "pagini": [
+      10
+    ],
+    "pagini_context": [
+      [
+        9,
+        10
+      ],
+      [
+        117,
+        117
+      ],
+      [
+        119,
+        119
+      ]
+    ],
+    "raspuns": "The `//` operator performs floor division in Python, as shown in the context where `17 // 3` results in `5`. This is mentioned on page 117.",
+    "tokeni_prompt": 956,
+    "tokeni_raspuns": 40,
+    "timp_citire": 26.445502,
+    "timp_generare": 4.925978,
+    "trunchiat": false
+  },
+  {
+    "id": "U04",
+    "dificultate": "usor",
+    "intrebare": "Which operator returns the remainder of a division?",
+    "raspuns_referinta": "The % operator (for example 17 % 3 is 2).",
+    "pagini": [
+      10
+    ],
+    "pagini_context": [
+      [
+        9,
+        10
+      ],
+      [
+        56,
+        57
+      ],
+      [
+        40,
+        40
+      ]
+    ],
+    "raspuns": "The % operator returns the remainder of a division. This is mentioned on page 9, where it states that \"the % operator returns the remainder of the division\" when used with integers like 17 and 3.",
+    "tokeni_prompt": 849,
+    "tokeni_raspuns": 46,
+    "timp_citire": 17.627969,
+    "timp_generare": 3.965513,
+    "trunchiat": false
+  },
+  {
+    "id": "U05",
+    "dificultate": "usor",
+    "intrebare": "What does EAFP stand for?",
+    "raspuns_referinta": "Easier to ask for forgiveness than permission: a coding style that assumes valid keys or attributes exist and catches exceptions if the assumption proves false.",
+    "pagini": [
+      116
+    ],
+    "pagini_context": [
+      [
+        116,
+        116
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        122,
+        122
+      ]
+    ],
+    "raspuns": "EAFP stands for \"Easier to ask for forgiveness than permission.\" This concept is described on page 116 as a common Python coding style that assumes the existence of valid keys or attributes and catches exceptions if the assumption proves false.",
+    "tokeni_prompt": 816,
+    "tokeni_raspuns": 49,
+    "timp_citire": 17.33316,
+    "timp_generare": 7.103672,
+    "trunchiat": false
+  },
+  {
+    "id": "U06",
+    "dificultate": "usor",
+    "intrebare": "What does LBYL stand for?",
+    "raspuns_referinta": "Look before you leap: a coding style that explicitly tests for pre-conditions before making calls or lookups.",
+    "pagini": [
+      119
+    ],
+    "pagini_context": [
+      [
+        119,
+        120
+      ],
+      [
+        89,
+        89
+      ],
+      [
+        26,
+        26
+      ]
+    ],
+    "raspuns": "LBYL stands for \"Look Before You Leap.\" It is a coding style that explicitly tests for pre-conditions before making calls or lookups, contrasting with the EAFP (Easier to Ask for Forgiveness than Permission) approach. This information is found on page 119.",
+    "tokeni_prompt": 882,
+    "tokeni_raspuns": 60,
+    "timp_citire": 28.023883,
+    "timp_generare": 7.812089,
+    "trunchiat": false
+  },
+  {
+    "id": "U07",
+    "dificultate": "usor",
+    "intrebare": "What is the primary prompt of the Python interactive interpreter?",
+    "raspuns_referinta": "Three greater-than signs (>>>). Continuation lines use the secondary prompt, three dots (...).",
+    "pagini": [
+      6
+    ],
+    "pagini_context": [
+      [
+        6,
+        6
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        113,
+        113
+      ]
+    ],
+    "raspuns": "The primary prompt is usually three greater-than signs (>>>). This is mentioned on page 6 in the context of the interactive mode.",
+    "tokeni_prompt": 838,
+    "tokeni_raspuns": 28,
+    "timp_citire": 23.609814,
+    "timp_generare": 2.538297,
+    "trunchiat": false
+  },
+  {
+    "id": "U08",
+    "dificultate": "usor",
+    "intrebare": "Which built-in function returns the length of a string?",
+    "raspuns_referinta": "len()",
+    "pagini": [
+      14
+    ],
+    "pagini_context": [
+      [
+        56,
+        57
+      ],
+      [
+        54,
+        54
+      ],
+      [
+        47,
+        47
+      ]
+    ],
+    "raspuns": "The provided context does not contain information about which built-in function returns the length of a string. I don't know based on the provided context.",
+    "tokeni_prompt": 896,
+    "tokeni_raspuns": 30,
+    "timp_citire": 24.031825,
+    "timp_generare": 3.23199,
+    "trunchiat": false
+  },
+  {
+    "id": "U09",
+    "dificultate": "usor",
+    "intrebare": "Which list method adds an item to the end of a list?",
+    "raspuns_referinta": "append(x)",
+    "pagini": [
+      31
+    ],
+    "pagini_context": [
+      [
+        31,
+        31
+      ],
+      [
+        31,
+        31
+      ],
+      [
+        32,
+        33
+      ]
+    ],
+    "raspuns": "The `list.append(x)` method adds an item to the end of the list. This is described on page 31.",
+    "tokeni_prompt": 944,
+    "tokeni_raspuns": 27,
+    "timp_citire": 19.226556,
+    "timp_generare": 2.427588,
+    "trunchiat": false
+  },
+  {
+    "id": "U10",
+    "dificultate": "usor",
+    "intrebare": "What does the break statement do?",
+    "raspuns_referinta": "It breaks out of the innermost enclosing for or while loop.",
+    "pagini": [
+      21
+    ],
+    "pagini_context": [
+      [
+        21,
+        21
+      ],
+      [
+        66,
+        66
+      ],
+      [
+        21,
+        22
+      ]
+    ],
+    "raspuns": "The break statement breaks out of the innermost enclosing for or while loop. It is used to terminate the loop early, unlike the else clause which runs when the loop terminates normally. The page number is 21.",
+    "tokeni_prompt": 952,
+    "tokeni_raspuns": 45,
+    "timp_citire": 19.941651,
+    "timp_generare": 4.015059,
+    "trunchiat": false
+  },
+  {
+    "id": "U11",
+    "dificultate": "usor",
+    "intrebare": "Which module provides regular expression tools?",
+    "raspuns_referinta": "The re module.",
+    "pagini": [
+      84
+    ],
+    "pagini_context": [
+      [
+        84,
+        84
+      ],
+      [
+        46,
+        47
+      ],
+      [
+        87,
+        87
+      ]
+    ],
+    "raspuns": "The `re` module provides regular expression tools for advanced string processing. This is mentioned on page 84.",
+    "tokeni_prompt": 743,
+    "tokeni_raspuns": 24,
+    "timp_citire": 15.997917,
+    "timp_generare": 2.008059,
+    "trunchiat": false
+  },
+  {
+    "id": "U12",
+    "dificultate": "usor",
+    "intrebare": "Which module is used to create virtual environments?",
+    "raspuns_referinta": "The venv module (for example: python3 -m venv tutorial-env).",
+    "pagini": [
+      97
+    ],
+    "pagini_context": [
+      [
+        97,
+        98
+      ],
+      [
+        97,
+        97
+      ],
+      [
+        97,
+        97
+      ]
+    ],
+    "raspuns": "The module used to create and manage virtual environments is called `venv`. This is mentioned on page 97.",
+    "tokeni_prompt": 712,
+    "tokeni_raspuns": 25,
+    "timp_citire": 14.392962,
+    "timp_generare": 2.096016,
+    "trunchiat": false
+  },
+  {
+    "id": "M01",
+    "dificultate": "mediu",
+    "intrebare": "Why does -3**2 give -9 in Python?",
+    "raspuns_referinta": "Because ** has higher precedence than the unary minus, so -3**2 is interpreted as -(3**2). To get 9 you write (-3)**2.",
+    "pagini": [
+      10
+    ],
+    "pagini_context": [
+      [
+        10,
+        11
+      ],
+      [
+        106,
+        107
+      ],
+      [
+        106,
+        106
+      ]
+    ],
+    "raspuns": "In Python, the exponentiation operator `**` has higher precedence than the subtraction operator `-`. Therefore, `-3**2` is interpreted as `-(3**2)`, which equals `-9`. To get the result of 9, you must use `(-3)**2` to ensure the subtraction happens first. This information is found on page 10.",
+    "tokeni_prompt": 1014,
+    "tokeni_raspuns": 76,
+    "timp_citire": 21.439056,
+    "timp_generare": 6.827712,
+    "trunchiat": false
+  },
+  {
+    "id": "M02",
+    "dificultate": "mediu",
+    "intrebare": "Why should you use the with keyword when working with files?",
+    "raspuns_referinta": "Because the file is properly closed after the block finishes, even if an exception is raised. It is also shorter than an equivalent try-finally.",
+    "pagini": [
+      57
+    ],
+    "pagini_context": [
+      [
+        57,
+        57
+      ],
+      [
+        57,
+        57
+      ],
+      [
+        57,
+        57
+      ]
+    ],
+    "raspuns": "The with keyword ensures the file is properly closed after its suite finishes, even if an exception is raised, preventing resource leaks. It also provides a shorter syntax than using try-finally blocks. (Page 57)",
+    "tokeni_prompt": 849,
+    "tokeni_raspuns": 45,
+    "timp_citire": 17.836269,
+    "timp_generare": 4.043755,
+    "trunchiat": false
+  },
+  {
+    "id": "M03",
+    "dificultate": "mediu",
+    "intrebare": "What is the difference between str() and repr()?",
+    "raspuns_referinta": "str() returns a fairly human-readable representation; repr() returns a representation that can be read by the interpreter (or forces a SyntaxError if there is no equivalent syntax).",
+    "pagini": [
+      53
+    ],
+    "pagini_context": [
+      [
+        53,
+        54
+      ],
+      [
+        54,
+        54
+      ],
+      [
+        89,
+        89
+      ]
+    ],
+    "raspuns": "The `str()` function returns human-readable representations, while `repr()` generates representations that can be read by the interpreter or force a SyntaxError if syntax is missing. For objects without a human-readable representation, `str()` and `repr()` return the same value. The page number is 53.",
+    "tokeni_prompt": 993,
+    "tokeni_raspuns": 62,
+    "timp_citire": 21.203828,
+    "timp_generare": 5.558875,
+    "trunchiat": false
+  },
+  {
+    "id": "M04",
+    "dificultate": "mediu",
+    "intrebare": "When does the else clause of a for loop run?",
+    "raspuns_referinta": "When the loop terminates by exhausting the sequence, but not when it is terminated by a break statement.",
+    "pagini": [
+      21
+    ],
+    "pagini_context": [
+      [
+        21,
+        22
+      ],
+      [
+        21,
+        21
+      ],
+      [
+        66,
+        66
+      ]
+    ],
+    "raspuns": "The else clause of a for loop runs when the loop terminates through exhaustion of the list or when the condition becomes false, but not when the loop is terminated by a break statement. This is exemplified by the code provided on page 21, which searches for prime numbers.",
+    "tokeni_prompt": 924,
+    "tokeni_raspuns": 57,
+    "timp_citire": 20.138177,
+    "timp_generare": 5.723732,
+    "trunchiat": false
+  },
+  {
+    "id": "M05",
+    "dificultate": "mediu",
+    "intrebare": "What is the problem with using a list as a default argument value in a function?",
+    "raspuns_referinta": "The default value is evaluated only once, at function definition, so the same list is shared between calls and accumulates items. The fix is to use None as the default and create the list inside the function.",
+    "pagini": [
+      24,
+      25
+    ],
+    "pagini_context": [
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        24
+      ],
+      [
+        23,
+        23
+      ]
+    ],
+    "raspuns": "Using a list as a default argument value causes the list to be shared between all subsequent calls to the function, leading to unexpected accumulation of arguments. This is because the default value is evaluated only once at the point of function definition, as explained on page 24.",
+    "tokeni_prompt": 972,
+    "tokeni_raspuns": 55,
+    "timp_citire": 20.618585,
+    "timp_generare": 4.788818,
+    "trunchiat": false
+  },
+  {
+    "id": "M06",
+    "dificultate": "mediu",
+    "intrebare": "What does range(5) generate?",
+    "raspuns_referinta": "The numbers 0, 1, 2, 3, 4. The end point is never part of the generated sequence. range returns an iterable object, not a list.",
+    "pagini": [
+      20
+    ],
+    "pagini_context": [
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        27,
+        27
+      ]
+    ],
+    "raspuns": "Based on the provided context, `range(5)` generates the sequence of numbers 0, 1, 2, 3, and 4. The text explicitly states that the given end point is never part of the generated sequence, and `range(5)` generates 5 values, which are the legal indices for a sequence of length 5. This is confirmed on page 20.",
+    "tokeni_prompt": 991,
+    "tokeni_raspuns": 83,
+    "timp_citire": 20.212433,
+    "timp_generare": 7.484419,
+    "trunchiat": false
+  },
+  {
+    "id": "M07",
+    "dificultate": "mediu",
+    "intrebare": "What happens if you try to change a character of a string by assigning to an index?",
+    "raspuns_referinta": "You get a TypeError, because Python strings are immutable. You have to create a new string instead.",
+    "pagini": [
+      14
+    ],
+    "pagini_context": [
+      [
+        13,
+        14
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        13
+      ]
+    ],
+    "raspuns": "Python strings are immutable, so attempting to assign a value to an indexed position results in a `TypeError`. For example, `word[0] = 'J'` raises an error because strings cannot be changed. Additionally, assigning to a slice, such as `word[2:] = 'py'`, also results in a `TypeError`.",
+    "tokeni_prompt": 1051,
+    "tokeni_raspuns": 70,
+    "timp_citire": 21.76975,
+    "timp_generare": 6.127909,
+    "trunchiat": false
+  },
+  {
+    "id": "M08",
+    "dificultate": "mediu",
+    "intrebare": "Why is a list not efficient for implementing a queue?",
+    "raspuns_referinta": "Appends and pops at the end are fast, but inserts or pops at the beginning are slow because all other elements have to be shifted. collections.deque should be used instead.",
+    "pagini": [
+      33
+    ],
+    "pagini_context": [
+      [
+        32,
+        33
+      ],
+      [
+        93,
+        94
+      ],
+      [
+        33,
+        33
+      ]
+    ],
+    "raspuns": "Lists are not efficient for implementing a queue because inserting or removing elements from the beginning requires shifting all other elements by one position. This operation is slow compared to appending or popping from the end of the list.",
+    "tokeni_prompt": 968,
+    "tokeni_raspuns": 42,
+    "timp_citire": 19.729371,
+    "timp_generare": 3.657403,
+    "trunchiat": false
+  },
+  {
+    "id": "M09",
+    "dificultate": "mediu",
+    "intrebare": "What is the difference between tuples and lists?",
+    "raspuns_referinta": "Tuples are immutable and usually contain heterogeneous elements accessed by unpacking or indexing; lists are mutable and their elements are usually homogeneous and accessed by iterating.",
+    "pagini": [
+      36
+    ],
+    "pagini_context": [
+      [
+        36,
+        36
+      ],
+      [
+        36,
+        36
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "raspuns": "Tuples are immutable, whereas lists are mutable. Tuples are often used for heterogeneous sequences, while lists are typically used for homogeneous sequences. Additionally, tuples cannot be assigned to individual items, but lists can. (Page 36)",
+    "tokeni_prompt": 1076,
+    "tokeni_raspuns": 49,
+    "timp_citire": 22.485912,
+    "timp_generare": 4.310073,
+    "trunchiat": false
+  },
+  {
+    "id": "M10",
+    "dificultate": "mediu",
+    "intrebare": "Why is the language called Python?",
+    "raspuns_referinta": "It is named after the BBC show Monty Python's Flying Circus and has nothing to do with reptiles.",
+    "pagini": [
+      4
+    ],
+    "pagini_context": [
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "raspuns": "The language is named after the BBC show \"Monty Python's Flying Circus\" and has nothing to do with reptiles. This information is found on page 4.",
+    "tokeni_prompt": 735,
+    "tokeni_raspuns": 35,
+    "timp_citire": 14.188365,
+    "timp_generare": 3.091517,
+    "trunchiat": false
+  },
+  {
+    "id": "M11",
+    "dificultate": "mediu",
+    "intrebare": "When is a finally clause executed?",
+    "raspuns_referinta": "Always, before leaving the try statement, whether an exception has occurred or not (also when leaving via break, continue or return).",
+    "pagini": [
+      66
+    ],
+    "pagini_context": [
+      [
+        66,
+        66
+      ],
+      [
+        66,
+        66
+      ],
+      [
+        62,
+        62
+      ]
+    ],
+    "raspuns": "Based on the provided context, a finally clause is executed in any event, whether an exception has occurred or not. It is also executed \"on the way out\" when any other clause of the try statement is left via a break, continue, or return statement. The page number used is 66.",
+    "tokeni_prompt": 835,
+    "tokeni_raspuns": 63,
+    "timp_citire": 17.18026,
+    "timp_generare": 5.735507,
+    "trunchiat": false
+  },
+  {
+    "id": "M12",
+    "dificultate": "mediu",
+    "intrebare": "If I change a module after importing it, why are my changes not visible in the same interpreter session?",
+    "raspuns_referinta": "Because each module is only imported once per interpreter session. You must restart the interpreter or use importlib.reload().",
+    "pagini": [
+      45
+    ],
+    "pagini_context": [
+      [
+        45,
+        45
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        50,
+        50
+      ]
+    ],
+    "raspuns": "According to the text, each module is only imported once per interpreter session, so changing it requires restarting the interpreter. If you want to test changes interactively, you can use `importlib.reload(modulename)`. The page number is 45.",
+    "tokeni_prompt": 897,
+    "tokeni_raspuns": 53,
+    "timp_citire": 19.105267,
+    "timp_generare": 4.734966,
+    "trunchiat": false
+  },
+  {
+    "id": "G01",
+    "dificultate": "greu",
+    "intrebare": "How can I avoid two projects needing different versions of the same library?",
+    "raspuns_referinta": "Use a separate virtual environment for each application, each with its own versions of the packages.",
+    "pagini": [
+      97
+    ],
+    "pagini_context": [
+      [
+        97,
+        97
+      ],
+      [
+        97,
+        97
+      ],
+      [
+        46,
+        46
+      ]
+    ],
+    "raspuns": "To avoid conflicting library versions, you should create a virtual environment that contains a specific version of Python along with the necessary packages. This ensures that each project operates in its own isolated environment without affecting others. You can find this information on page 97 of the Python Tutorial.",
+    "tokeni_prompt": 709,
+    "tokeni_raspuns": 56,
+    "timp_citire": 14.391657,
+    "timp_generare": 4.953176,
+    "trunchiat": false
+  },
+  {
+    "id": "G02",
+    "dificultate": "greu",
+    "intrebare": "How can a Python file be both runnable directly and importable by other files?",
+    "raspuns_referinta": "Put the script code under if __name__ == \"__main__\": so it runs only when the file is executed as the main program, not when it is imported.",
+    "pagini": [
+      45
+    ],
+    "pagini_context": [
+      [
+        50,
+        51
+      ],
+      [
+        45,
+        45
+      ],
+      [
+        111,
+        111
+      ]
+    ],
+    "raspuns": "To make a Python file runnable directly and importable, you can add the following code at the end of the module: `if __name__ == \"__main__\":`. This ensures that the code inside the block only executes when the file is run as a script, while allowing the rest of the code to be imported normally. (Page 45)",
+    "tokeni_prompt": 905,
+    "tokeni_raspuns": 73,
+    "timp_citire": 18.324222,
+    "timp_generare": 6.301396,
+    "trunchiat": false
+  },
+  {
+    "id": "G03",
+    "dificultate": "greu",
+    "intrebare": "Why does 0.1 + 0.1 + 0.1 not equal 0.3?",
+    "raspuns_referinta": "Because 0.1 cannot be represented exactly as a binary (base 2) fraction, the stored value is only an approximation, so summing three of them does not give exactly the approximation of 0.3.",
+    "pagini": [
+      105,
+      106
+    ],
+    "pagini_context": [
+      [
+        106,
+        107
+      ],
+      [
+        41,
+        41
+      ],
+      [
+        106,
+        106
+      ]
+    ],
+    "raspuns": "The text explains that this happens because binary floating-point arithmetic cannot represent the decimal value 0.1 exactly, leading to rounding errors in each operation. The page number is 106.",
+    "tokeni_prompt": 884,
+    "tokeni_raspuns": 40,
+    "timp_citire": 18.559562,
+    "timp_generare": 3.501776,
+    "trunchiat": false
+  },
+  {
+    "id": "G04",
+    "dificultate": "greu",
+    "intrebare": "How can I compare two floating point results that should be equal but differ slightly?",
+    "raspuns_referinta": "Round both results after the calculation (post-rounding), e.g. round(a, 10) == round(b, 10); pre-rounding the inputs does not help.",
+    "pagini": [
+      106
+    ],
+    "pagini_context": [
+      [
+        106,
+        107
+      ],
+      [
+        41,
+        41
+      ],
+      [
+        94,
+        95
+      ]
+    ],
+    "raspuns": "You can use the `round()` function to round floating-point results to a specific number of decimal places, making them comparable. For example, `round(0.1 + 0.1 + 0.1, 10)` returns `0.3`, which is equal to `round(0.3, 10)`. This approach is detailed on page 106.",
+    "tokeni_prompt": 785,
+    "tokeni_raspuns": 83,
+    "timp_citire": 9.416834,
+    "timp_generare": 7.240534,
+    "trunchiat": false
+  },
+  {
+    "id": "G05",
+    "dificultate": "greu",
+    "intrebare": "What should I use instead of float for money calculations that must match calculations done by hand?",
+    "raspuns_referinta": "The decimal module (Decimal type), which offers exact decimal representation and control over rounding.",
+    "pagini": [
+      94
+    ],
+    "pagini_context": [
+      [
+        107,
+        107
+      ],
+      [
+        107,
+        107
+      ],
+      [
+        107,
+        107
+      ]
+    ],
+    "raspuns": "You should use the `decimal` module for exact decimal representation, as it implements arithmetic suitable for accounting applications. This module is mentioned on page 107.",
+    "tokeni_prompt": 897,
+    "tokeni_raspuns": 34,
+    "timp_citire": 18.657482,
+    "timp_generare": 3.179311,
+    "trunchiat": false
+  },
+  {
+    "id": "G06",
+    "dificultate": "greu",
+    "intrebare": "Why is from module import * discouraged?",
+    "raspuns_referinta": "It introduces an unknown set of names into the interpreter, possibly hiding names you already defined, and leads to poorly readable code.",
+    "pagini": [
+      44
+    ],
+    "pagini_context": [
+      [
+        50,
+        50
+      ],
+      [
+        50,
+        51
+      ],
+      [
+        44,
+        44
+      ]
+    ],
+    "raspuns": "The `from module import *` syntax is discouraged because it imports all names from a module except those starting with an underscore, potentially hiding previously defined variables. This practice introduces an unknown set of names into the interpreter, which can obscure existing code. The context notes that in most cases, Python programmers avoid this facility for these reasons. (Page 44)",
+    "tokeni_prompt": 859,
+    "tokeni_raspuns": 73,
+    "timp_citire": 17.324392,
+    "timp_generare": 6.501698,
+    "trunchiat": false
+  },
+  {
+    "id": "G07",
+    "dificultate": "greu",
+    "intrebare": "How can I loop over two lists at the same time?",
+    "raspuns_referinta": "Pair them with the zip() function: for q, a in zip(questions, answers).",
+    "pagini": [
+      39
+    ],
+    "pagini_context": [
+      [
+        39,
+        39
+      ],
+      [
+        39,
+        40
+      ],
+      [
+        16,
+        16
+      ]
+    ],
+    "raspuns": "You can loop over two lists at the same time using the `zip()` function to pair their entries together. For example, if you have two lists, you can iterate through them with `for q, a in zip(questions, answers):` to access corresponding elements. This is explained on page 39.",
+    "tokeni_prompt": 1029,
+    "tokeni_raspuns": 65,
+    "timp_citire": 21.128204,
+    "timp_generare": 6.289206,
+    "trunchiat": false
+  },
+  {
+    "id": "G08",
+    "dificultate": "greu",
+    "intrebare": "How do I get both the position and the value when looping over a list?",
+    "raspuns_referinta": "Use the enumerate() function: for i, v in enumerate(sequence).",
+    "pagini": [
+      39
+    ],
+    "pagini_context": [
+      [
+        39,
+        39
+      ],
+      [
+        39,
+        40
+      ],
+      [
+        31,
+        31
+      ]
+    ],
+    "raspuns": "To get both the position and the value when looping over a list, use the `enumerate()` function. This is described on page 39. For example, `for i, v in enumerate(['tic', 'tac', 'toe']):` prints the index `i` and the value `v` at the same time.",
+    "tokeni_prompt": 998,
+    "tokeni_raspuns": 69,
+    "timp_citire": 11.481783,
+    "timp_generare": 6.167007,
+    "trunchiat": false
+  },
+  {
+    "id": "G09",
+    "dificultate": "greu",
+    "intrebare": "How is a generator different from a regular function?",
+    "raspuns_referinta": "It uses yield to return data; each time next() is called it resumes where it left off, remembering its local variables and execution state, and raises StopIteration automatically when it ends.",
+    "pagini": [
+      80
+    ],
+    "pagini_context": [
+      [
+        80,
+        81
+      ],
+      [
+        117,
+        117
+      ],
+      [
+        81,
+        81
+      ]
+    ],
+    "raspuns": "Generators are written like regular functions but use the `yield` statement to return data instead of returning a value directly. They automatically create `__iter__()` and `__next__()` methods, and they save local variables and execution state between calls. When a generator terminates, it automatically raises `StopIteration` to signal the end of iteration.",
+    "tokeni_prompt": 683,
+    "tokeni_raspuns": 71,
+    "timp_citire": 13.016062,
+    "timp_generare": 6.489344,
+    "trunchiat": false
+  },
+  {
+    "id": "G10",
+    "dificultate": "greu",
+    "intrebare": "What goes wrong if a class uses a list as a class variable to store data for each instance?",
+    "raspuns_referinta": "The single list is shared by all instances, so data added by one instance appears in all of them. It should be an instance variable created in __init__.",
+    "pagini": [
+      75
+    ],
+    "pagini_context": [
+      [
+        74,
+        75
+      ],
+      [
+        74,
+        75
+      ],
+      [
+        74,
+        74
+      ]
+    ],
+    "raspuns": "If a class uses a list as a class variable, all instances share the same list object, causing modifications to one instance to affect all others. For example, adding a trick to one dog's list would appear in the list of all dogs. This is demonstrated in the code where `d.tricks` unexpectedly contains both tricks added to `d` and `e` after they were initialized separately.",
+    "tokeni_prompt": 927,
+    "tokeni_raspuns": 81,
+    "timp_citire": 15.402194,
+    "timp_generare": 5.891178,
+    "trunchiat": false
+  },
+  {
+    "id": "G11",
+    "dificultate": "greu",
+    "intrebare": "Is self a reserved keyword in Python?",
+    "raspuns_referinta": "No. Naming the first method argument self is only a convention; the name has no special meaning to Python.",
+    "pagini": [
+      76
+    ],
+    "pagini_context": [
+      [
+        76,
+        76
+      ],
+      [
+        29,
+        29
+      ],
+      [
+        78,
+        78
+      ]
+    ],
+    "raspuns": "No, `self` is not a reserved keyword in Python. According to the context, it is described as a convention rather than a special meaning to Python. The text states, \"This is nothing more than a convention: the name self has absolutely no special meaning to Python.\" (Page 76).",
+    "tokeni_prompt": 723,
+    "tokeni_raspuns": 63,
+    "timp_citire": 11.080458,
+    "timp_generare": 5.08611,
+    "trunchiat": false
+  },
+  {
+    "id": "G12",
+    "dificultate": "greu",
+    "intrebare": "What should I do if I need to modify a list while iterating over it?",
+    "raspuns_referinta": "Do not modify the list directly while looping over it. Either iterate over a copy of the list, for example a slice copy words[:], or create a new list instead. Either solution is fine.",
+    "pagini": [
+      20
+    ],
+    "pagini_context": [
+      [
+        15,
+        15
+      ],
+      [
+        31,
+        31
+      ],
+      [
+        19,
+        20
+      ]
+    ],
+    "raspuns": "You should make a copy of the sequence you are iterating over to avoid modifying it while the loop is running. The context suggests using slice notation, such as `words[:]`, to create a copy before modifying the original list. This is recommended because iterating over a sequence does not implicitly make a copy.",
+    "tokeni_prompt": 1111,
+    "tokeni_raspuns": 61,
+    "timp_citire": 18.160653,
+    "timp_generare": 4.315996,
+    "trunchiat": false
+  },
+  {
+    "id": "N01",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How do I connect to a PostgreSQL database in Python?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        101,
+        102
+      ]
+    ],
+    "raspuns": "The provided context does not contain information about connecting to a PostgreSQL database in Python. I don't know based on the provided context.",
+    "tokeni_prompt": 906,
+    "tokeni_raspuns": 27,
+    "timp_citire": 15.002987,
+    "timp_generare": 1.873885,
+    "trunchiat": false
+  },
+  {
+    "id": "N02",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How do I create a window with a button using Tkinter?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        20,
+        20
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        112,
+        112
+      ]
+    ],
+    "raspuns": "I don't know based on the provided context. The context discusses Python interactive mode and for loops but does not contain information about Tkinter or creating windows with buttons.",
+    "tokeni_prompt": 704,
+    "tokeni_raspuns": 34,
+    "timp_citire": 10.742705,
+    "timp_generare": 2.447752,
+    "trunchiat": false
+  },
+  {
+    "id": "N03",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How does the walrus operator := work?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        27,
+        27
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        40,
+        40
+      ]
+    ],
+    "raspuns": "The provided context does not contain information about the walrus operator (`:=`). I don't know based on the provided context.",
+    "tokeni_prompt": 923,
+    "tokeni_raspuns": 26,
+    "timp_citire": 14.910884,
+    "timp_generare": 1.958677,
+    "trunchiat": false
+  },
+  {
+    "id": "N04",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How do I write an HTTP server with asyncio?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        85,
+        85
+      ],
+      [
+        114,
+        114
+      ],
+      [
+        48,
+        48
+      ]
+    ],
+    "raspuns": "The provided context does not contain information on how to write an HTTP server with asyncio. I don't know based on the provided context.",
+    "tokeni_prompt": 965,
+    "tokeni_raspuns": 28,
+    "timp_citire": 16.233526,
+    "timp_generare": 1.978821,
+    "trunchiat": false
+  },
+  {
+    "id": "N05",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How do I define a dataclass?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        115,
+        115
+      ],
+      [
+        120,
+        120
+      ],
+      [
+        79,
+        79
+      ]
+    ],
+    "raspuns": "The provided context does not contain information on how to define a dataclass. I don't know based on the provided context.",
+    "tokeni_prompt": 843,
+    "tokeni_raspuns": 26,
+    "timp_citire": 13.494375,
+    "timp_generare": 1.795875,
+    "trunchiat": false
+  },
+  {
+    "id": "N06",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How do I install Python on macOS with Homebrew?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        99,
+        100
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        98,
+        98
+      ]
+    ],
+    "raspuns": "The provided context does not contain information about installing Python on macOS with Homebrew. I don't know based on the provided context.",
+    "tokeni_prompt": 919,
+    "tokeni_raspuns": 27,
+    "timp_citire": 14.950796,
+    "timp_generare": 1.857334,
+    "trunchiat": false
+  },
+  {
+    "id": "N07",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How does the match statement for structural pattern matching work?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        84,
+        84
+      ],
+      [
+        41,
+        41
+      ],
+      [
+        37,
+        37
+      ]
+    ],
+    "raspuns": "The provided context does not contain information about a \"match statement\" or \"structural pattern matching.\" The context only covers string pattern matching using the `re` module and comparisons of sequences. Therefore, I don't know based on the provided context.",
+    "tokeni_prompt": 559,
+    "tokeni_raspuns": 50,
+    "timp_citire": 6.529719,
+    "timp_generare": 3.404206,
+    "trunchiat": false
+  },
+  {
+    "id": "N08",
+    "dificultate": "fara_raspuns",
+    "intrebare": "How do I train a neural network with PyTorch?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "pagini_context": [
+      [
+        115,
+        115
+      ],
+      [
+        97,
+        98
+      ],
+      [
+        99,
+        100
+      ]
+    ],
+    "raspuns": "The provided context does not contain information about training neural networks with PyTorch. I don't know based on the provided context.",
+    "tokeni_prompt": 823,
+    "tokeni_raspuns": 27,
+    "timp_citire": 12.863338,
+    "timp_generare": 1.962129,
+    "trunchiat": false
+  }
+]
