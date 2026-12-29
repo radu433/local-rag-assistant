@@ -1,0 +1,204 @@
+[
+  {
+    "id": "VU1",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "Which keyword introduces a function definition?",
+    "raspuns_referinta": "The def keyword, followed by the function name and the parenthesized list of parameters.",
+    "pagini": [
+      22
+    ],
+    "sectiune": "Defining Functions",
+    "dovezi": [
+      "The keyword def introduces a function definition"
+    ]
+  },
+  {
+    "id": "VU2",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "What does the continue statement do?",
+    "raspuns_referinta": "It continues with the next iteration of the loop, skipping the rest of the current iteration.",
+    "pagini": [
+      21
+    ],
+    "sectiune": "break and continue Statements, and else Clauses on Loops",
+    "dovezi": [
+      "continues with the next iteration of the loop"
+    ]
+  },
+  {
+    "id": "VU3",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "Which keyword is used to create small anonymous functions?",
+    "raspuns_referinta": "The lambda keyword, for example lambda a, b: a+b.",
+    "pagini": [
+      27
+    ],
+    "sectiune": "More on Defining Functions",
+    "dovezi": [
+      "Small anonymous functions can be created with the lambda keyword"
+    ]
+  },
+  {
+    "id": "VU4",
+    "dificultate": "usor",
+    "tip": "fapt",
+    "intrebare": "Which statement removes an item from a list by its index?",
+    "raspuns_referinta": "The del statement. Unlike pop(), it does not return a value; it can also remove slices or clear the whole list.",
+    "pagini": [
+      35
+    ],
+    "sectiune": "The del statement",
+    "dovezi": [
+      "remove an item from a list given its index instead of its value: the del statement"
+    ]
+  },
+  {
+    "id": "VM1",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "What happens if you try to read a dictionary value using a key that does not exist?",
+    "raspuns_referinta": "It is an error: extracting a value with a non-existent key raises an error (a KeyError).",
+    "pagini": [
+      38
+    ],
+    "sectiune": "Dictionaries",
+    "dovezi": [
+      "It is an error to extract a value using a non-existent key"
+    ]
+  },
+  {
+    "id": "VM2",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "What is a docstring?",
+    "raspuns_referinta": "An optional string literal written as the first statement of a function body; it is the function's documentation string.",
+    "pagini": [
+      22
+    ],
+    "sectiune": "Defining Functions",
+    "dovezi": [
+      "documentation string, or docstring"
+    ]
+  },
+  {
+    "id": "VM3",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "What is the difference between list.extend() and list.append()?",
+    "raspuns_referinta": "append(x) adds a single item to the end of the list, while extend(iterable) appends all the items from the iterable.",
+    "pagini": [
+      31
+    ],
+    "sectiune": "More on Lists",
+    "dovezi": [
+      "Extend the list by appending all the items from the iterable"
+    ]
+  },
+  {
+    "id": "VM4",
+    "dificultate": "mediu",
+    "tip": "explicatie",
+    "intrebare": "What do the operators is and is not check?",
+    "raspuns_referinta": "Whether two objects are really the same object (identity, not equality); this only matters for mutable objects like lists.",
+    "pagini": [
+      40
+    ],
+    "sectiune": "Comparing Sequences and Other Types",
+    "dovezi": [
+      "compare whether two objects are really the same object"
+    ]
+  },
+  {
+    "id": "VG1",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "How can I write a function that accepts any number of positional arguments?",
+    "raspuns_referinta": "Use an arbitrary argument list (*args): the extra arguments are wrapped up in a tuple.",
+    "pagini": [
+      26
+    ],
+    "sectiune": "More on Defining Functions",
+    "dovezi": [
+      "called with an arbitrary number of arguments"
+    ]
+  },
+  {
+    "id": "VG2",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "How do I create my own kind of error for my program?",
+    "raspuns_referinta": "Define a new exception class, typically derived (directly or indirectly) from the Exception class.",
+    "pagini": [
+      65
+    ],
+    "sectiune": "User-defined Exceptions",
+    "dovezi": [
+      "Programs may name their own exceptions by creating a new exception class",
+      "derived from the Exception class"
+    ]
+  },
+  {
+    "id": "VG3",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "What is a memory-efficient way to process a big text file one line at a time?",
+    "raspuns_referinta": "Loop over the file object (for line in f:); this is memory efficient, fast, and leads to simple code.",
+    "pagini": [
+      58
+    ],
+    "sectiune": "Reading and Writing Files",
+    "dovezi": [
+      "you can loop over the file object. This is memory efficient"
+    ]
+  },
+  {
+    "id": "VG4",
+    "dificultate": "greu",
+    "tip": "reformulare",
+    "intrebare": "How can I save a dictionary to a file as text and load it back later?",
+    "raspuns_referinta": "Use the json module: json.dump() serializes the data to a text file and json.load() decodes it back.",
+    "pagini": [
+      59
+    ],
+    "sectiune": "Reading and Writing Files",
+    "dovezi": [
+      "popular data interchange format called JSON"
+    ]
+  },
+  {
+    "id": "VN1",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How do I write tests with pytest fixtures?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "pytest is not covered. The tutorial mentions unittest and doctest, so related chunks will be retrieved; a hard trap."
+  },
+  {
+    "id": "VN2",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How do I run a Python application inside a Docker container?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "Not covered by the tutorial."
+  },
+  {
+    "id": "VN3",
+    "dificultate": "fara_raspuns",
+    "tip": "capcana",
+    "intrebare": "How do I define a model in Django?",
+    "raspuns_referinta": "I don't know based on the provided context.",
+    "pagini": [],
+    "sectiune": null,
+    "dovezi": [],
+    "nota": "Not covered. 'model' and class definitions may pull in the Classes chapter."
+  }
+]

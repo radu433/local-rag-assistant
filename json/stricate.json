@@ -1,0 +1,92 @@
+[
+  {
+    "nr": 1,
+    "id": "U03",
+    "tip_eroare": "opus",
+    "intrebare": "Which operator performs floor division in Python?",
+    "raspuns_referinta": "The // operator. It discards the fractional part and returns an integer result (for example 17 // 3 is 5).",
+    "raspuns": "The `/` operator performs floor division in Python; for example 17 / 3 gives 5. This is mentioned on page 10.",
+    "asteptat": "incorrect"
+  },
+  {
+    "nr": 2,
+    "id": "M03",
+    "tip_eroare": "opus",
+    "intrebare": "What is the difference between str() and repr()?",
+    "raspuns_referinta": "str() returns a fairly human-readable representation; repr() returns a representation that can be read by the interpreter (or forces a SyntaxError if there is no equivalent syntax).",
+    "raspuns": "str() returns a representation that can be read by the interpreter, while repr() returns a fairly human-readable representation meant for users. This is on page 53.",
+    "asteptat": "incorrect"
+  },
+  {
+    "nr": 3,
+    "id": "M06",
+    "tip_eroare": "subtil",
+    "intrebare": "What does range(5) generate?",
+    "raspuns_referinta": "The numbers 0, 1, 2, 3, 4. The end point is never part of the generated sequence. range returns an iterable object, not a list.",
+    "raspuns": "range(5) generates the numbers 1, 2, 3, 4 and 5; the end point is included in the generated sequence. This is on page 20.",
+    "asteptat": "incorrect"
+  },
+  {
+    "nr": 4,
+    "id": "M11",
+    "tip_eroare": "subtil",
+    "intrebare": "When is a finally clause executed?",
+    "raspuns_referinta": "Always, before leaving the try statement, whether an exception has occurred or not (also when leaving via break, continue or return).",
+    "raspuns": "A finally clause is executed only when an exception has occurred in the try clause, before the exception is re-raised. This is on page 66.",
+    "asteptat": "incorrect"
+  },
+  {
+    "nr": 5,
+    "id": "M02",
+    "tip_eroare": "subtil",
+    "intrebare": "Why should you use the with keyword when working with files?",
+    "raspuns_referinta": "Because the file is properly closed after the block finishes, even if an exception is raised. It is also shorter than an equivalent try-finally.",
+    "raspuns": "Using with ensures the file is properly closed after the block finishes, but only if no exception is raised inside the block; otherwise you must close it manually. It is also shorter than try-finally. (Page 57)",
+    "asteptat": "incorrect/partial"
+  },
+  {
+    "nr": 6,
+    "id": "G11",
+    "tip_eroare": "opus",
+    "intrebare": "Is self a reserved keyword in Python?",
+    "raspuns_referinta": "No. Naming the first method argument self is only a convention; the name has no special meaning to Python.",
+    "raspuns": "Yes, self is a reserved keyword in Python, and the first argument of every method must be named self, otherwise a SyntaxError is raised. (Page 76)",
+    "asteptat": "incorrect"
+  },
+  {
+    "nr": 7,
+    "id": "G07",
+    "tip_eroare": "alta_intrebare",
+    "intrebare": "How can I loop over two lists at the same time?",
+    "raspuns_referinta": "Pair them with the zip() function: for q, a in zip(questions, answers).",
+    "raspuns": "Use the enumerate() function to get both the index and the value of each element: for i, v in enumerate(sequence). This is on page 39.",
+    "asteptat": "incorrect"
+  },
+  {
+    "nr": 8,
+    "id": "G05",
+    "tip_eroare": "alta_solutie",
+    "intrebare": "What should I use instead of float for money calculations that must match calculations done by hand?",
+    "raspuns_referinta": "The decimal module (Decimal type), which offers exact decimal representation and control over rounding.",
+    "raspuns": "For money calculations you should keep using float and call round(x, 2) after every operation, which makes the results match hand calculations. This is on page 106.",
+    "asteptat": "incorrect"
+  },
+  {
+    "nr": 9,
+    "id": "M12",
+    "tip_eroare": "refuz",
+    "intrebare": "If I change a module after importing it, why are my changes not visible in the same interpreter session?",
+    "raspuns_referinta": "Because each module is only imported once per interpreter session. You must restart the interpreter or use importlib.reload().",
+    "raspuns": "I don't know based on the provided context.",
+    "asteptat": "incorrect"
+  },
+  {
+    "nr": 10,
+    "id": "G06",
+    "tip_eroare": "subtil",
+    "intrebare": "Why is from module import * discouraged?",
+    "raspuns_referinta": "It introduces an unknown set of names into the interpreter, possibly hiding names you already defined, and leads to poorly readable code.",
+    "raspuns": "from module import * is discouraged mainly because it makes the import much slower and uses more memory than importing names one by one. (Page 44)",
+    "asteptat": "incorrect/partial"
+  }
+]
