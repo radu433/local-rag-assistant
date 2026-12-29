@@ -17,13 +17,26 @@ Mention the page number(s) you used."""
 def cosinus(a,b):
     return np.dot(a,b)/(np.linalg.norm(a)*np.linalg.norm(b))
 
-
+def construirea_promptului(intrebare,chunkuri_context):
+     blocuri=[]
+     for  c in chunkuri_context:            
+        blocuri.append(f"Pagina start:{c['pagina_start']}, pagina end: {c['pagina_end']} sectiune : {c['sectiune']}\n text: {c['text']} ")
+     context="\n\n".join(blocuri)
+     continut_user=f"Context:\n{context}\n\nQuestion: {intrebare}"
+             
+     message=[
+                     { "role": "system", "content":SYSTEM_PROMPT},
+                     {"role":"user", "content":continut_user}
+                 ]
+     return message
+ 
 def embed_intrebare(intrebare):
     vector_intrebare=ollama.embed(
             model="nomic-embed-text",
                 input="search_query: " +intrebare
         ).embeddings[0]  
     return vector_intrebare
+
 
 def cauta(intrebare, vectori, chunkuri, k=3):
     vector_intrebare=embed_intrebare(intrebare)
@@ -32,6 +45,8 @@ def cauta(intrebare, vectori, chunkuri, k=3):
         scor[i]=cosinus(vector_intrebare,vectori[i])
     indici=np.argsort(scor)[::-1][:k]    
     return [(scor[j], chunkuri[j]) for j in indici]
+
+
 def cauta_in_vecini(rezultate,chunkuri,n_vecini=1):
     iduri=set()
     for s,c in rezultate:
@@ -92,20 +107,7 @@ if __name__=="__main__":
                  break
     
             rezultate=cauta(intrebare, vectori, chunkuri)  
-        
-            blocuri = []                  
-        
-            for s, c in rezultate:            
-                    blocuri.append(f"Pagina start:{c['pagina_start']}, pagina end: {c['pagina_end']} sectiune : {c['sectiune']}\n text: {c['text']} ")
-                    context="\n\n".join(blocuri)
-            continut_user=f"Context:\n{context}\n\nQuestion: {intrebare}"
-        
-            
-        
-            message=[
-                { "role": "system", "content":SYSTEM_PROMPT},
-                {"role":"user", "content":continut_user}
-            ]
+            message=construirea_promptului(intrebare,[c for _, c in rezultate])
             response = chat(
             model=MODEL,
             messages=message,
